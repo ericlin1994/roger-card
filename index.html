@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<!-- LINE 內建瀏覽器快取很兇：強制每次重抓，避免使用者拿到舊版 -->
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>陳俊岳 Roger Chen｜銓治工程 居家服務部經理</title>
+<meta name="description" content="專業工法・細節把關，施工透明・進度掌握。科技測漏・外牆防水・屋頂防水・壁癌修繕｜0983-607002">
+
+<!-- ═══════════════════════════════════════════════════════════
+     LINE / FB 分享預覽（貼連結自動展開成名片圖卡）
+     分享預覽的 og:image／og:url 由 client.json 的 links.page_url 自動寫入，不需手改
+     ═══════════════════════════════════════════════════════════ -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="陳俊岳 Roger Chen｜銓治工程 居家服務部經理">
+<meta property="og:description" content="專業工法・細節把關，施工透明・進度掌握。科技測漏・外牆防水・屋頂防水・壁癌修繕｜0983-607002">
+<meta property="og:image" content="https://roger.cardtaiwan.com/og-v5.jpg">
+<meta property="og:url" content="https://roger.cardtaiwan.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F3A68">
+<link rel="icon" type="image/svg+xml" href="img/favicon-mark.svg">
+
+<link rel="preload" as="font" type="font/woff2" href="fonts/NotoSansTC-var.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/Inter-var.woff2" crossorigin>
+<style>
+  /* 自架字型（subset，SIL OFL）：思源黑體 Noto Sans TC ＋ Inter；明朝體只用在標誌字標，網頁不載入 */
+  @font-face{font-family:"Noto Sans TC";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/NotoSansTC-var.woff2") format("woff2")}
+  @font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/Inter-var.woff2") format("woff2")}
+  :root{
+    --navy:#1F3A68; --navy-2:#142744; --navy-3:#3A64A8;
+    --brown:#1B6DB7; --gold:#1B6DB7; --gold-2:#4E93D6; --btn:#1B6DB7; --btn-2:#3F84C3;
+    --body-ink:#26282B; --paper:#E6ECF3; --muted:#6E6F72; /* CIS 鼠僅供 ≥18.66px 大字（AA 3:1）；小字用 --muted-sm */ --muted-sm:rgba(38,40,43,.78); --brown-text:#1B6DB7; --red:#C8432B;
+    --radius:20px;
+    /* TODO C: 官網 / LINE / IG / FB 連結集中在頁面最下方 JS 的 LINKS 物件，改那裡就好 */
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Inter","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,sans-serif;
+    background:var(--paper);color:var(--body-ink);line-height:1.7;
+    padding-bottom:calc(20px + env(safe-area-inset-bottom));
+  }
+  .wrap{max-width:520px;margin:0 auto;padding:0 0 30px}
+  b,strong{font-weight:800}
+
+  /* ── 主卡 ── */
+  /* 主視覺底：真照片（客戶官網實拍，模糊壓暗）＋ 品牌深藍漸層疊在上面，
+     漸層的 alpha 是為了讓白字與 logo 讀得出來 —— 換背景圖時這個 alpha 要重新調。 */
+  .hero{position:relative;
+        background-image:linear-gradient(160deg,rgba(15,27,51,.74) 0%,rgba(20,31,48,.46) 52%,rgba(20,31,48,.86) 100%),
+                         url("hero-bg-v3.jpg");
+        background-size:cover,cover;
+        background-position:center top,center 32%;
+        background-repeat:no-repeat,no-repeat;
+        background-color:var(--navy-2);
+        color:#fff;border-radius:0 0 28px 28px;padding:22px 20px 20px;text-align:center;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+        background:radial-gradient(120% 85% at 82% -12%,rgba(78,147,214,.22),transparent 62%)}
+  .logo-img{display:block;width:62%;height:auto;margin:14px auto 4px}
+  .portrait{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:16px auto 12px;border-radius:50%;object-fit:cover;
+        border:2px solid rgba(255,255,255,.85);box-shadow:0 12px 32px rgba(0,0,0,.20);background:#2b3b5c;display:block}
+  .portrait-ph{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:16px auto 12px;border-radius:50%;
+        display:flex;align-items:center;justify-content:center;font-size:13px;letter-spacing:.2em;
+        border:2px dashed rgba(255,255,255,.45);color:rgba(255,255,255,.6);background:rgba(255,255,255,.06)}
+  .name{font-size:30px;font-weight:900;letter-spacing:.04em;margin:0 0 4px}
+  .name span{font-size:19px;font-weight:600;letter-spacing:.06em}
+  .role{font-size:13px;color:#C9D3E6;margin:0;letter-spacing:.06em}
+  .svcline{margin:6px auto 0;max-width:340px;font-size:12px;line-height:1.5;color:var(--gold-2);letter-spacing:.08em}
+  .btn.primary{background:linear-gradient(180deg,var(--btn-2),var(--btn));color:#fff;font-weight:800;
+       border-color:rgba(255,255,255,.34);
+       box-shadow:0 6px 0 var(--navy), 0 14px 24px rgba(20,28,48,.34), inset 0 1px 0 rgba(255,255,255,.24)}
+  .slogan{margin:12px auto 0;max-width:340px;font-size:17px;line-height:1.7;font-weight:600;color:#E6ECF3}
+  .slogan i{display:block;font-style:normal;font-size:15px;color:var(--gold-2);letter-spacing:.2em}
+  .slogan .big{font-size:23px;display:block}
+
+  .tags{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+  .tag{font-size:13px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.10);
+       border:1px solid rgba(255,255,255,.20);color:#E4ECF6;letter-spacing:.04em}
+  .trust{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0 0}
+  .trust span{font-size:12px;font-weight:700;color:#CFE1F2;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 11px;white-space:nowrap}
+  .creds{list-style:none;padding:0;margin:0}
+  .creds li{display:flex;gap:10px;font-size:13px;color:#3C4658;padding:5px 0;border-bottom:1px dashed rgba(22,35,61,.10)}
+  .creds li b{color:var(--brown);min-width:44px;font-weight:800}
+  .gear{margin:10px 0 0;font-size:13px;color:var(--muted-sm);line-height:1.7}
+
+  .actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin-top:20px}
+  .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+       padding:12px 5px;border-radius:12px;text-decoration:none;font-size:13px;font-weight:700;
+       color:#fff;background:linear-gradient(180deg,var(--navy-3),var(--navy-2));
+       border:1px solid rgba(255,255,255,.16);letter-spacing:.03em;
+       /* 立體：硬邊厚度 + 內上緣高光 + 柔散陰影 */
+       box-shadow:0 6px 0 var(--navy), 0 14px 24px rgba(20,28,48,.34), inset 0 1px 0 rgba(255,255,255,.24);
+       transform:translateY(0);
+       transition:transform .07s ease, box-shadow .07s ease, filter .12s ease}
+  .btn:active,.btn.is-pressed{
+       transform:translateY(4px);
+       box-shadow:0 1px 0 var(--navy), 0 3px 8px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.14);
+       filter:brightness(1.08)}
+  .btn .ic{font-size:19px;line-height:1}
+  /* 社群官方 logo（inline SVG）：跟 emoji 圖示同高，置中 */
+  .btn .ic svg{width:20px;height:20px;display:block}
+  /* Google Maps 是水滴形，視覺重量比方形 logo 輕，單獨放大補償 */
+  .btn .ic svg.gm{width:auto;height:22px}
+  .btn.line{background:var(--btn)}
+  .btn.tel{background:linear-gradient(180deg,#2E4675,var(--navy-2))}
+  /* CHIP_BTN_START（由 rebuild_page.py 產生，勿手改） */
+  .actions .btn{font-size:13px;min-height:44px;border-radius:12px}
+  .actions .btn:not(.primary):not(.line){
+       background:transparent;border:1px solid rgba(255,255,255,.40);color:rgba(255,255,255,.86);
+       border-radius:12px;box-shadow:none;transform:none;filter:none;
+       transition:background .16s, border-color .16s, color .16s}
+  .actions .btn:not(.primary):not(.line):active,
+  .actions .btn:not(.primary):not(.line).is-pressed{
+       background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.62);color:#FFFFFF;
+       transform:none;box-shadow:none;filter:none}
+  .actions .btn .ic svg[stroke]{stroke:currentColor}
+  .card .actions .btn:not(.primary):not(.line){
+       border-color:rgba(31,58,104,.55);color:rgba(31,58,104,.86)}
+  .card .actions .btn:not(.primary):not(.line):active,
+  .card .actions .btn:not(.primary):not(.line).is-pressed{
+       background:rgba(31,58,104,.08);border-color:rgba(31,58,104,.75);color:#1F3A68}
+  /* CHIP_BTN_END */
+  /* MORE_BTN_START（由 rebuild_page.py 產生，勿手改） */
+  .info a.btn{display:flex;color:#fff;text-decoration:none;min-height:48px;padding:12px 8px;margin-top:14px;font-size:15px}
+  .more{margin-top:6px;border-top:1px dashed rgba(22,35,61,.10)}
+  .more summary{display:flex;align-items:center;min-height:44px;cursor:pointer;list-style:none;
+       font-size:14px;font-weight:700;color:var(--brown-text);letter-spacing:.04em}
+  .more summary::-webkit-details-marker{display:none}
+  .more summary::after{content:"＋";margin-left:auto;font-size:16px}
+  .more[open] summary::after{content:"－"}
+  /* MORE_BTN_END */
+
+  /* ── 區塊標題 ── */
+  .sec-title{font-size:12px;font-weight:700;color:var(--muted-sm);letter-spacing:.18em;margin:26px 20px 10px}
+  .sec-title em{font-style:normal;color:var(--brown-text)}
+
+  /* ── 橫向卡片輪播（對應原圖 1/7～7/7） ── */
+  .rail{display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 16px;scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  /* 左右箭頭（JS 在 bindRail 建立）：疊在輪播列兩側、垂直置中（rail 上 4px／下 16px padding 故偏移 -6px） */
+  .rail-wrap{position:relative}
+  .rail-arrow{position:absolute;top:0;z-index:2;width:40px;height:40px;padding:0 0 3px;
+    border:1px solid rgba(29,109,182,.55);border-radius:50%;background:rgba(230,236,243,.82);color:var(--navy);
+    font-size:30px;line-height:1;font-family:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 12px 32px rgba(0,0,0,.20);
+    -webkit-tap-highlight-color:transparent;transition:opacity .2s,background .2s,top .25s ease}
+  .rail-arrow.prev{left:2px}
+  .rail-arrow.next{right:2px}
+  .rail-arrow:hover:not(:disabled){background:rgba(230,236,243,.96);color:var(--brown)}
+  .rail-arrow:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .rail-arrow:disabled{opacity:.38;border-color:rgba(29,109,182,.4);cursor:default;box-shadow:none}
+  .rail-arrow[hidden]{display:none}
+  .card{flex:0 0 86%;scroll-snap-align:center;background:#fff;border-radius:var(--radius);
+        padding:18px 16px;box-shadow:0 12px 32px rgba(0,0,0,.20);border:1px solid rgba(22,35,61,.06)}
+  .card h2{margin:0 0 4px;font-size:19px;font-weight:700;color:var(--navy);letter-spacing:.02em;line-height:1.5}
+  .card h2 em{font-style:normal;color:var(--brown)}
+  .card .sub{margin:0 0 14px;font-size:13px;color:var(--muted-sm)}
+  .card p{margin:0 0 10px;font-size:15px;line-height:1.75;color:#3C4658}
+
+  .grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 4px}
+  .grid6 div{background:#E6ECF3;border:1px solid rgba(22,35,61,.08);border-radius:12px;
+             padding:10px 4px;text-align:center;font-size:13px;font-weight:700;color:var(--navy)}
+  .grid6 div span{display:block;font-size:17px;margin-bottom:3px}
+
+  .box{background:#E6ECF3;border:1px dashed rgba(22,35,61,.18);border-radius:12px;padding:14px;margin-top:12px}
+  .box .bt{font-size:13px;font-weight:800;color:var(--brown-text);letter-spacing:.1em;margin-bottom:8px;text-align:center}
+  .box ul{margin:0;padding:0;list-style:none}
+  .box li{position:relative;padding-left:22px;font-size:15px;color:#3C4658;margin-bottom:8px}
+  .box li:last-child{margin-bottom:0}
+  .box li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brown);font-weight:800}
+  .box.warn li::before{content:"✕";color:var(--red)}
+  .talk{margin-top:12px;background:var(--navy);color:#fff;border-radius:12px;padding:12px 14px;
+        font-size:13px;text-align:center;font-weight:700;letter-spacing:.03em}
+
+  /* 三大服務 */
+  .svc{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px dashed rgba(22,35,61,.12)}
+  .svc:last-child{border-bottom:0}
+  .svc .ico{flex:0 0 40px;height:40px;border-radius:12px;background:#E6ECF3;display:flex;
+            align-items:center;justify-content:center;font-size:19px}
+  .svc h3{margin:0 0 2px;font-size:17px;color:var(--navy)}
+  .svc .tagsm{font-size:12px;color:var(--brown-text);font-weight:700;letter-spacing:.06em;margin-bottom:4px}
+  .svc p{margin:0;font-size:15px;color:#4A5468;line-height:1.7}
+
+  /* 數據 */
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 14px}
+  .stats div{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:12px;padding:13px 10px;text-align:center}
+  .stats b{display:block;font-size:23px;color:var(--brown);letter-spacing:.02em;line-height:1.3}
+  .stats span{font-size:12px;color:#CBD5E8;letter-spacing:.02em}
+  .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+  .steps li{position:relative;padding:9px 0 9px 46px;border-bottom:1px dashed rgba(22,35,61,.10);font-size:15px;color:#3C4658}
+  .steps li:last-child{border-bottom:0}
+  .steps li::before{counter-increment:s;content:"0" counter(s);position:absolute;left:0;top:9px;
+        font-size:13px;font-weight:800;color:#fff;background:var(--brown);border-radius:8px;padding:3px 7px}
+  .steps b{color:var(--navy)}
+
+  /* 2x2 工藝 */
+  .craft{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+  .craft figure{margin:0;background:#E6ECF3;border-radius:12px;overflow:hidden;border:1px solid rgba(22,35,61,.07)}
+  .craft .ph{aspect-ratio:4/3;background:#E7EDF5;
+             display:flex;align-items:center;justify-content:center;font-size:11px;color:#9AA1AE;letter-spacing:.1em}
+  .craft img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .craft figcaption{padding:9px 9px 11px}
+  .craft h3{margin:0 0 3px;font-size:15px;color:var(--navy)}
+  .craft p{margin:0;font-size:13px;color:#5A6478;line-height:1.65}
+
+  /* 作品牆 */
+  /* 3 欄 × 4 列＝12 格：第一張 2×2 佔 4 格 + 其餘 8 張各 1 格 */
+  .wall{display:grid;grid-template-columns:repeat(3,1fr);margin:6px 20px 0;padding:0;gap:4px;background:none;box-shadow:none}
+  .wall figure{margin:0;border-radius:8px;overflow:hidden;background:#E6ECF3;border:1px solid rgba(22,35,61,.07);
+               transition:transform .12s ease-out}
+  .wall figure.is-pressed{transform:scale(.96)}
+  .wall figure:first-child{grid-column:span 2;grid-row:span 2;position:relative}
+  .wall img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+  /* 大圖用絕對定位填滿格子：不參與列高計算（直式照片也不會把列撐高） */
+  .wall figure:first-child img{position:absolute;top:0;left:0;height:100%;aspect-ratio:auto}
+  /* 現場紀錄：依案場分組的小標題（每組各自一個相簿） */
+  .wall-head{display:flex;align-items:baseline;gap:8px;margin:20px 20px 10px;font-size:13px}
+  .wall-head b{font-size:15px;font-weight:800;color:var(--navy)}
+  .wall-head span{color:var(--muted-sm);font-size:13px}
+  .wall-head em{margin-left:auto;font-style:normal;color:var(--muted-sm);font-size:12px;letter-spacing:.06em}
+  .wall img,.craft img{cursor:zoom-in}
+  .wall .ph{aspect-ratio:1/1;background:#E7EDF5;
+            display:flex;align-items:center;justify-content:center;font-size:11px;color:#9AA1AE;letter-spacing:.1em}
+
+  /* Google 評論 */
+  .rev{display:flex;gap:11px;padding:12px 0;border-bottom:1px dashed rgba(22,35,61,.12)}
+  .rev:last-of-type{border-bottom:0}
+  .rev .pic{flex:0 0 74px;width:74px;height:74px;border-radius:8px;overflow:hidden;background:#E7EDF5}
+  .rev .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .rev .pic.ph{display:flex;align-items:center;justify-content:center;font-size:11px;color:#9AA1AE;text-align:center;padding:4px}
+  .rev .who{font-size:13px;font-weight:800;color:var(--navy)}
+  .rev .txt{font-size:13px;color:#4A5468;line-height:1.65;margin:3px 0 0}
+
+  .count{text-align:center;font-size:12px;color:var(--muted-sm);margin:-4px 0 0;letter-spacing:.06em}
+  .count b{color:var(--navy)}
+  /* 圓點模式：只有 JS 成功建好圓點後才會加 .is-dots；沒跑到就維持上面的靜態文字 */
+  .count.is-dots{font-size:0;display:flex;justify-content:center;gap:0;margin:-10px 0 -2px}
+  /* 視覺 6×6，靠 padding + background-clip 把可點區域放大到約 14×34 */
+  .count.is-dots i{box-sizing:content-box;width:6px;height:6px;padding:14px 4px;border-radius:4px;
+        background:rgba(37,48,67,.2);background-clip:content-box;cursor:pointer;
+        -webkit-tap-highlight-color:transparent;transition:width .2s,background-color .2s}
+  .count.is-dots i.on{width:18px;background-color:var(--brown)}
+
+  /* 圖片淡入：只有 JS 加上 html.has-js 後才會隱藏，JS 沒跑圖片永遠可見 */
+  html.has-js img{transition:opacity .25s}
+  html.has-js img:not(.loaded){opacity:0}
+
+  /* 置中的卡片陰影加深（只動 box-shadow，不碰 transform，避免影響 scroll-snap） */
+  .card{transition:box-shadow .25s}
+  .card.is-center{box-shadow:0 12px 32px rgba(0,0,0,.20)}
+
+  /* ── 桌機滑鼠拖曳捲動（按住左鍵拖＝捲動頁面）──
+     只在「滑鼠」裝置（hover + 精準指標）生效，手機／平板觸控完全不受影響。
+     JS 掛好才會加上 html.drag-scroll，JS 沒跑就維持原本的預設游標。 */
+  html.drag-scroll body{cursor:grab}
+  html.drag-scroll a,html.drag-scroll button,html.drag-scroll .btn,html.drag-scroll label,
+  html.drag-scroll input,html.drag-scroll select,html.drag-scroll textarea{cursor:pointer}
+  html.drag-scroll .wall img,html.drag-scroll .craft img{cursor:zoom-in}
+  html.drag-scroll #lightbox{cursor:zoom-out}
+  /* 拖曳中：游標變抓住、禁止選取文字與圖片殘影 */
+  html.drag-scroll.dragging,html.drag-scroll.dragging *{cursor:grabbing !important;
+        -webkit-user-select:none !important;user-select:none !important}
+
+  /* 作品／工藝圖放大 */
+  #lightbox{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;
+        padding:16px;background:rgba(10,15,25,.92);cursor:zoom-out;-webkit-tap-highlight-color:transparent}
+  #lightbox[hidden]{display:none}
+  #lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+  /* 放大檢視的左右切換（作品牆／施工項目圖共用同一組控制項） */
+  #lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;padding:0;border:0;
+        border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:30px;line-height:1;cursor:pointer;
+        display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;
+        -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+  #lightbox .lb-nav:hover{background:rgba(255,255,255,.30)}
+  #lightbox .lb-nav[hidden]{display:none}
+  #lightbox .lb-prev{left:10px}
+  #lightbox .lb-next{right:10px}
+  #lightbox .lb-close{position:absolute;top:12px;right:12px;width:42px;height:42px;padding:0;border:0;border-radius:50%;
+        background:rgba(255,255,255,.16);color:#fff;font-size:17px;line-height:1;cursor:pointer;
+        display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+  #lightbox .lb-close:hover{background:rgba(255,255,255,.30)}
+  #lightbox .lb-count{position:absolute;top:22px;left:50%;transform:translateX(-50%);color:#fff;font-size:13px;
+        letter-spacing:.1em;font-variant-numeric:tabular-nums;opacity:.8;pointer-events:none}
+  #lightbox .lb-count[hidden]{display:none}
+  @media (max-width:420px){#lightbox .lb-nav{width:42px;height:42px;font-size:23px}}
+
+  /* 門市資訊 */
+  .info{margin:6px 20px 0;background:#fff;border-radius:var(--radius);padding:16px;
+        box-shadow:0 12px 32px rgba(0,0,0,.20);border:1px solid rgba(22,35,61,.06)}
+  .info .row{display:flex;gap:10px;padding:12px 0;border-bottom:1px dashed rgba(22,35,61,.10);font-size:15px}
+  .info .row:last-child{border-bottom:0}
+  .info .k{flex:0 0 68px;color:var(--muted-sm);font-size:13px;padding-top:3px;letter-spacing:.06em}
+  .info a{display:inline-block;padding:6px 0;color:var(--navy);text-decoration:underline;
+          text-decoration-color:var(--gold-2);text-underline-offset:4px;min-height:32px;font-weight:700}
+  .info .soc a{margin-right:18px;display:inline-flex;align-items:center;gap:6px}
+  .info .soc a svg{width:16px;height:16px;display:block;flex:0 0 16px}
+  .info .note{font-size:13px;color:var(--muted-sm)}
+  .info .val{font-size:15px;font-weight:700;color:var(--navy)}
+
+  /* 置頂分享列：滑到哪裡都按得到 */
+  .topbar{position:sticky;top:0;z-index:30;padding:8px 16px 6px;
+          background:linear-gradient(180deg,var(--paper) 70%,rgba(230,236,243,.85) 100%)}
+  /* 次要樣式：白底＋細外框＋深藍字，主角讓給底部 .dock 的 LINE／電話 */
+  .topbar button{width:100%;padding:7px 10px;border:1px solid rgba(37,48,67,.28);border-radius:12px;
+          background:#fff;color:var(--navy);
+          font-size:13px;font-weight:700;font-family:inherit;letter-spacing:.06em;
+          box-shadow:0 12px 32px rgba(0,0,0,.20);
+          transform:translateY(0);
+          transition:transform .07s ease, box-shadow .07s ease, filter .12s ease}
+  .topbar button:active,.topbar button.is-pressed{
+          transform:translateY(1px);filter:brightness(.96);
+          box-shadow:none}
+  /* 呼吸提示改成 filter（原本動 box-shadow 會把立體厚度蓋掉） */
+  .topbar button.hint{animation:pulse 1.6s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){
+    .topbar button.hint{animation:none}
+    /* 此區塊在檔案較前面，選擇器加 html 前綴提高優先權，才蓋得過後面定義的 transition */
+    html .wall figure,html .card,html .count.is-dots i{transition:none}
+    html.has-js img:not(.never){transition:none}
+  }
+  .btn:focus-visible,.topbar button:focus-visible{outline:3px solid var(--gold-2);outline-offset:3px}
+  @keyframes pulse{0%,100%{filter:brightness(1)}
+                   50%{filter:brightness(1.14) drop-shadow(0 0 7px rgba(29,109,182,.55))}}
+  /* 底部常駐列：sticky（in-flow，不用 fixed）。放在 #pageContent 最後，捲動時黏在視窗底部，
+     捲到頁尾時回到自然位置，不會蓋住下方 tip／footer */
+  .dock{position:sticky;bottom:0;z-index:30;margin-top:18px;
+        display:grid;grid-template-columns:1.4fr 1fr;gap:10px;
+        padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+        background:linear-gradient(180deg,rgba(230,236,243,.82) 0%,rgba(230,236,243,.97) 40%);
+        backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+        border-top:1px solid rgba(37,48,67,.10)}
+  .dock .btn{flex-direction:row;gap:8px;min-height:48px;padding:12px 8px;font-size:15px;font-weight:800}
+  /* 底部常駐列：靜止 1.5 秒後自動收起（不再蓋住下方內容），一捲動／拖曳就滑出來。
+     捲到頁尾時維持顯示（那時它已在自然位置，不會蓋到東西）。
+     焦點進入（鍵盤 Tab）也強制顯示，避免鍵盤使用者找不到按鈕。 */
+  .dock{transition:transform .26s cubic-bezier(.4,0,.2,1), opacity .26s ease}
+  html.dock-idle .dock{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}
+  html.dock-idle .dock:focus-within{transform:none;opacity:1;pointer-events:auto}
+  @media (prefers-reduced-motion: reduce){ .dock{transition:none} }
+  .share{margin:18px 20px 0}
+  .share button{width:100%;padding:16px;border:0;border-radius:12px;background:var(--navy);color:#fff;
+        font-size:15px;font-weight:800;font-family:inherit;letter-spacing:.06em;
+        box-shadow:0 6px 0 var(--navy), 0 14px 24px rgba(20,28,48,.34), inset 0 1px 0 rgba(255,255,255,.24);
+        transform:translateY(0);
+        transition:transform .07s ease, box-shadow .07s ease, filter .12s ease}
+  .share button:active,.share button.is-pressed{
+        transform:translateY(4px);filter:brightness(1.08);
+        box-shadow:0 1px 0 var(--navy), 0 3px 8px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.14)}
+  .tip{font-size:12px;color:var(--muted-sm);text-align:center;margin:10px 20px 0;line-height:1.75}
+  #diag{display:none;margin:14px 20px 0;padding:12px 14px;border-radius:12px;background:#12192B;
+        color:#8FE3B0;font:12px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-all}
+  #diag.show{display:block}
+  #diag .bad{color:#FF9B8A}
+  footer{text-align:center;font-size:12px;color:var(--muted-sm);margin:24px 20px 0;line-height:1.9}
+  /* DESKTOP_START（由 rebuild_page.py 產生，勿手改） */
+  @media (min-width:960px){
+    .wrap{max-width:1120px}
+    #pageContent{display:grid;grid-template-columns:420px 1fr;column-gap:32px}
+    #pageContent>*{grid-column:2}
+    #pageContent>.hero{grid-column:1;grid-row:1/99;position:sticky;top:0;align-self:start}
+    .rail{flex-wrap:wrap;overflow:visible;scroll-snap-type:none}
+    .card{flex:1 1 calc(50% - 7px)}
+    .rail-arrow,.count,.count.is-dots{display:none}
+    .dock{display:none}
+  }
+  /* DESKTOP_END */
+  /* ═══ 分享模式：整頁只留一顆大按鈕（點卡片分享鈕進來時） ═══ */
+  /* 按鈕固定在畫面最下方：用 flex + sticky，不依賴 position:fixed
+     （LINE 內建瀏覽器對 fixed 的處理不一致；flex 的 min-height:100dvh
+       + margin-top:auto 在任何情況下都會把按鈕推到畫面底部） */
+  #shareScreen{display:none;flex-direction:column;min-height:100vh;min-height:100dvh;
+          padding:30px 22px 0;text-align:center}
+  html.share-mode .wrap{display:none !important}
+  html.share-mode #shareScreen{display:flex}
+  #shareScreen .ss-logo{margin:40px 0 6px}
+  #shareScreen .ss-logo img{display:block;width:min(62%,260px);height:auto;margin:0 auto}
+  #shareScreen .ss-tip{color:#4A5468;font-size:15px;line-height:1.95;margin:26px 0 14px}
+  /* 主按鈕：立體（漸層 + 硬邊厚度 + 內高光）、正下方置中、按下會沉下去 */
+  #shareScreen button{display:block;width:100%;max-width:460px;margin:0 auto;
+          padding:22px 18px;border:0;border-radius:16px;
+          background:linear-gradient(180deg,#41526F 0%,var(--navy) 52%,#1B2434 100%);
+          color:#fff;font-size:23px;font-weight:800;font-family:inherit;letter-spacing:.06em;
+          box-shadow:0 6px 0 var(--navy), 0 14px 24px rgba(20,28,48,.34), inset 0 1px 0 rgba(255,255,255,.24);
+          transform:translateY(0);
+          transition:transform .07s ease, box-shadow .07s ease, filter .12s ease;
+          -webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer}
+  /* 點擊回饋：整顆往下沉、立體厚度收掉 */
+  #shareScreen button:active,
+  #shareScreen button.is-pressed{
+          transform:translateY(5px);
+          box-shadow:0 1px 0 var(--navy), 0 3px 8px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.14);
+          filter:brightness(1.07)}
+  /* 處理中（選擇器已開啟）：維持按下的樣子並變暗 */
+  #shareScreen button.is-busy{
+          transform:translateY(4px);cursor:default;filter:brightness(.93);
+          box-shadow:0 2px 0 var(--navy), 0 8px 16px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.16)}
+  /* 底部 CTA 條：靠 flex 推到底部（margin-top:auto），內容變長時 sticky 也會黏著 */
+  #shareScreen .ss-bar{
+          position:sticky;bottom:0;margin-top:auto;z-index:50;width:auto;
+          margin-left:-22px;margin-right:-22px;
+          padding:14px 22px calc(16px + env(safe-area-inset-bottom));
+          background:linear-gradient(180deg,rgba(230,236,243,.70) 0%,rgba(230,236,243,.97) 45%);
+          backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+          border-top:1px solid rgba(37,48,67,.10)}
+  #shareScreen .ss-bar button{margin:0 auto}
+  /* 「用 LINE 開啟並分享」連結：外觀與 #shareScreen button 一致（它是 <a>，不是 button） */
+  #shareScreen .ss-openline{display:block;box-sizing:border-box;width:100%;max-width:460px;margin:0 auto 14px;
+          padding:22px 18px;border:0;border-radius:16px;text-align:center;text-decoration:none;
+          background:linear-gradient(180deg,#41526F 0%,var(--navy) 52%,#1B2434 100%);
+          color:#fff;font-size:23px;font-weight:800;font-family:inherit;letter-spacing:.06em;
+          box-shadow:0 6px 0 var(--navy), 0 14px 24px rgba(20,28,48,.34), inset 0 1px 0 rgba(255,255,255,.24);
+          transform:translateY(0);
+          transition:transform .07s ease, box-shadow .07s ease, filter .12s ease;
+          -webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer}
+  #shareScreen .ss-openline:active{
+          transform:translateY(5px);
+          box-shadow:0 1px 0 var(--navy), 0 3px 8px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.14);
+          filter:brightness(1.07)}
+  #ssDiag{display:none;margin:26px 0 0;padding:12px 14px;border-radius:12px;background:#12192B;color:#D8DEE9;
+          font-size:11px;line-height:1.7;text-align:left;white-space:pre-wrap;font-family:Menlo,Consolas,monospace}
+  #shareScreen .ss-loading{display:none;color:#4A5468;font-size:15px;font-weight:700;
+    letter-spacing:.08em;text-align:center;margin:auto 0;padding:60px 0}
+  html.share-wait #shareScreen .ss-loading{display:block}
+  html.share-wait #shareScreen .ss-logo,
+  html.share-wait #shareScreen .ss-tip,
+  html.share-wait #shareScreen .ss-bar{visibility:hidden}
+</style>
+<script>
+/* 分享模式：在畫面繪製前就決定，避免先閃過一頁式網站再隱藏 */
+(function(){
+  var raw = location.search + location.hash;
+  try{ raw = decodeURIComponent(raw); }catch(e){}
+  if(raw.indexOf('share=1') !== -1) document.documentElement.className = 'share-mode share-wait';
+})();
+</script>
+<!--SEO_BEGIN-->
+<link rel="canonical" href="https://roger.cardtaiwan.com/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","url":"https://roger.cardtaiwan.com/","inLanguage":"zh-Hant","mainEntity":{"@id":"https://roger.cardtaiwan.com/#person"}},{"@type":"Person","@id":"https://roger.cardtaiwan.com/#person","name":"陳俊岳","alternateName":"Roger Chen","jobTitle":"銓治工程　居家服務部經理","url":"https://roger.cardtaiwan.com/","image":"https://roger.cardtaiwan.com/og-v5.jpg","telephone":"0983-607002","address":{"@type":"PostalAddress","streetAddress":"新北市永和區仁愛路 202 巷 40 號 1 樓","addressCountry":"TW"},"worksFor":{"@type":"Organization","name":"銓治工程有限公司","legalName":"銓治工程有限公司","url":"https://www.waterproofs.tw/"},"sameAs":["https://www.facebook.com/profile.php?id=100082911653865","https://line.me/R/ti/p/@waterproof888","https://www.waterproofs.tw/"]}]}</script>
+<!--SEO_END-->
+</head>
+<body>
+<!-- 分享模式畫面：點卡片上的「分享給好友」進來時只顯示這一塊 -->
+<div id="shareScreen">
+  <div class="ss-loading">正在開啟分享…</div>
+  <div class="ss-logo"><img src="img/logo-qz-indigo.png" alt="銓治工程 SENJI WATERPROOFING" width="1320" height="401"></div>
+  <p class="ss-tip" id="ssTip">正在為你開啟分享對象…</p>
+  <div class="ss-bar"><button id="ssBtn" onclick="fireShare()">📤 選擇分享對象</button>
+      <button id="ssLinkBtn" onclick="shareLinkFallback('使用者選擇')">🔗 改用連結分享</button></div>
+  <pre id="ssDiag"></pre>
+</div>
+<div class="wrap">
+
+  <!-- ═══════════ 分享列（置頂） ═══════════ -->
+  <div class="topbar">
+    <button id="shareBtn" onclick="shareCard()">📤 分享這張名片</button>
+  </div>
+
+<!-- CONTENT_START -->
+<!-- 這一整塊是「名片頁內容」；共用中繼頁會把客戶這一段抓過去顯示，
+     所以換客戶時只要重跑本檔即可，兩邊內容自動一致 -->
+<div id="pageContent">
+  <!-- ═══════════ 1　主卡 ═══════════ -->
+  <header class="hero">
+    <img class="logo-img" src="img/logo-qz-white.png" alt="銓治工程 SENJI WATERPROOFING" width="1320" height="401" decoding="async">
+
+    <!-- TODO: 形象照存成 photo.jpg 放同一資料夾；沒有檔案時顯示佔位圈 -->
+    <img class="portrait" src="photo_avatar-v5.jpg" alt="陳俊岳 Roger Chen" fetchpriority="high" decoding="async" width="134" height="134"
+         onerror="this.outerHTML='<div class=&quot;portrait-ph&quot;>形象照</div>'">
+
+    <h1 class="name">陳俊岳 <span>Roger Chen</span></h1>
+    <p class="role">銓治工程　居家服務部經理</p>
+    <p class="svcline">科技測漏・外牆防水・屋頂防水・壁癌修繕</p>
+
+    <div class="slogan">
+      <i>“</i>
+      <span class="big">專業工法・細節把關</span>
+      施工透明・進度掌握
+      <i>”</i>
+    </div>
+
+    <nav class="actions" style="grid-template-columns:repeat(3,1fr)">
+      <a class="btn primary" href="https://line.me/R/ti/p/@waterproof888"><span class="ic"><img src="img/icon-line-w-v3.png" width="20" height="20" alt="" style="display:block;object-fit:contain" decoding="async"></span>LINE 諮詢</a>
+      <a class="btn" href="https://www.waterproofs.tw/"><span class="ic"><img src="img/icon-web-v2.png" width="20" height="20" alt="" style="display:block;object-fit:contain" decoding="async"></span>官方網站</a>
+      <a class="btn" href="https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"><span class="ic"><img src="img/icon-repair-v2.png" width="20" height="20" alt="" style="display:block;object-fit:contain" decoding="async"></span>修繕需求</a>
+    </nav>
+    <div class="trust"><span>信義房屋漏水保固廠商</span><span>信義居家認證合作廠商</span><span>營建防水 丙級技術士（國家證照）</span><span>CRAA 工業繩索技術員（高空作業認證）</span></div>
+  </header>
+
+  <!-- ═══════════ 2 ═══════════ -->
+  <div class="sec-title">ABOUT｜<em>認識銓治</em></div>
+  <div class="rail" id="rail">
+
+    <article class="card">
+      <h2>我們專為<em>誰服務</em></h2>
+      <div class="grid6">
+        <div><span>🏠</span>屋主</div><div><span>🔑</span>房東</div><div><span>🤝</span>房仲夥伴</div><div><span>🏘️</span>社區管委會</div><div><span>🏪</span>店家與企業</div>
+      </div>
+      <div class="box">
+        <div class="bt">客人常遇到的問題</div>
+        <ul class="warn">
+          <li>每逢下雨，窗框或牆面就滲水？</li><li>天花板漏水，找不到漏水來源？</li><li>壁癌反覆出現，重新粉刷還是沒改善？</li><li>浴室疑似漏水，影響樓下鄰居？</li><li>屋頂防水老化，不知道該局部修補還是重新施作？</li><li>社區外牆磁磚鬆動、剝落，不知道如何安排高空修繕？</li>
+        </ul>
+      </div>
+      <div class="talk">遇到以上任何一種情況，都歡迎先來聊聊。</div>
+    </article>
+
+    <!-- ═══════════ 3 ═══════════ -->
+    <article class="card">
+      <h2>我們能為你做什麼</h2>
+      <p class="sub">先釐清原因，再說明處理方式</p>
+      <div class="svc">
+        <div class="ico">🔍</div>
+        <div>
+          <h3>科技測漏</h3>
+          <div class="tagsm">儀器檢測 · 現場測試 · 釐清來源</div>
+          <p>透過科技檢測設備與現場測試，協助釐清滲漏來源。</p>
+        </div>
+      </div><div class="svc">
+        <div class="ico">🏢</div>
+        <div>
+          <h3>外牆防水</h3>
+          <div class="tagsm">外牆 · 窗框 · 接縫</div>
+          <p>針對外牆、窗框及接縫滲水，依現場條件規劃防水與高空修繕。</p>
+        </div>
+      </div><div class="svc">
+        <div class="ico">🛁</div>
+        <div>
+          <h3>屋頂與浴廁防水</h3>
+          <div class="tagsm">屋頂 · 浴室 · 廁所</div>
+          <p>依現場狀況及使用需求，安排防水整修。</p>
+        </div>
+      </div><div class="svc">
+        <div class="ico">🧱</div>
+        <div>
+          <h3>室內止漏與壁癌修繕</h3>
+          <div class="tagsm">止漏 · 壁癌 · 牆面復原</div>
+          <p>處理滲漏及受損牆面，安排後續復原。</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- ═══════════ 4a ═══════════ -->
+    <article class="card">
+      <h2>為什麼選擇 <em>銓治</em>？</h2>
+      <div class="stats">
+        <div><b>20+ 年</b><span>防水抓漏實務經驗</span></div><div><b>丙級</b><span>營建防水技術士・高空繩索認證</span></div><div><b>實績</b><span>兩廳院・都發局・上市集團</span></div>
+      </div>
+      <p class="sub" style="margin:14px 0 6px">實績與資格</p>
+      <ul class="creds"><li><b>2024</b><span>上市集團　屋頂外牆防水</span></li><li><b>2024</b><span>兩廳院　局部拆除、外牆防水粉刷工程</span></li><li><b>2022</b><span>都發局－新州屋　外牆防水工程</span></li></ul>
+      <p class="gear">檢測設備：FLIR 紅外線熱像儀・非破壞混凝土水分計・工業內視鏡・水壓測試</p>
+    </article>
+
+    <!-- ═══════════ 4b ═══════════ -->
+    <article class="card">
+      <h2>從檢測到完工，五步說清楚</h2>
+      <p class="sub" style="margin-bottom:8px">從需求諮詢到完工交付，五步說清楚</p>
+      <ol class="steps">
+        <li><b>需求諮詢</b>　提供漏水位置、發生情況及現場照片。</li><li><b>現場勘查</b>　了解現場狀況，評估是否需要進一步檢測。</li><li><b>方案報價</b>　說明施工範圍、處理方式、工程費用與預估工期。</li><li><b>排程施工</b>　確認報價後安排施作，主動回報施工進度。</li><li><b>完工交付</b>　確認施作成果，提供約定的工程文件與保固說明。</li>
+      </ol>
+    </article>
+
+    <!-- ═══════════ 5 ═══════════ -->
+    <article class="card">
+      <h2>施工<em>項目</em></h2>
+      <div class="craft" data-album="craft">
+        <figure>
+          <img src="craft1.jpg" alt="科技測漏｜非破壞定位" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'">
+          <figcaption><h3>科技測漏｜非破壞定位</h3><p>以紅外線熱像儀與水分計判讀溫度、含水率差異，不拆牆也能找出滲水源頭</p></figcaption>
+        </figure><figure>
+          <img src="craft2.jpg" alt="高壓灌注｜結構止漏" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'">
+          <figcaption><h3>高壓灌注｜結構止漏</h3><p>沿裂縫埋設止漏針頭灌注止水材，先止住水路，再進行後續防水</p></figcaption>
+        </figure><figure>
+          <img src="craft3.jpg" alt="衛浴防水｜蓄水試漏" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'">
+          <figcaption><h3>衛浴防水｜蓄水試漏</h3><p>防水層完成後蓄水試漏，確認無滲漏才進入下一道工序</p></figcaption>
+        </figure><figure>
+          <img src="craft4.jpg" alt="壁癌修繕｜見磚根治" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'">
+          <figcaption><h3>壁癌修繕｜見磚根治</h3><p>壁癌處打除至結構層、重新打底粉光，不靠表面覆蓋掩飾</p></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- ═══════════ 6 ═══════════ -->
+    <article class="card">
+      <h2>施工<em>案例</em></h2>
+      <p class="sub">實際施作案例（屋頂水塔、騎樓結構與外牆高空）</p>
+      <div class="craft case-album" data-album="case">
+        <figure>
+          <img src="case1.jpg" alt="案例 1" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case2.jpg" alt="案例 2" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case3.jpg" alt="案例 3" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case4.jpg" alt="案例 4" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case5.jpg" alt="案例 5" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case6.jpg" alt="案例 6" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case7.jpg" alt="案例 7" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case8.jpg" alt="案例 8" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case9.jpg" alt="案例 9" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case10.jpg" alt="案例 10" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case11.jpg" alt="案例 11" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure><figure>
+          <img src="case12.jpg" alt="案例 12" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>案例照</div>'">
+        </figure>
+      </div>
+    </article>
+
+    <!-- ═══════════ 7 ═══════════ -->
+    <article class="card">
+      <h2>聯絡<em>銓治工程</em></h2>
+      <div class="box" style="text-align:center;background:#E6ECF3;border-style:solid">
+        <p style="margin:0 0 6px;font-weight:800;color:var(--navy);font-size:15px">家裡有漏水或壁癌困擾？</p>
+        <p style="margin:0;font-weight:800;color:var(--brown);font-size:15px">加入 LINE，讓銓治協助您</p>
+        <p style="margin:8px 0 0;font-size:13px;color:#4A5468">傳送現場照片與問題描述，先了解，再安排勘查。</p>
+      </div>
+
+      <nav class="actions" style="grid-template-columns:repeat(3,1fr);margin-top:16px">
+        <a class="btn line" href="https://line.me/R/ti/p/@waterproof888"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.9A8.5 8.5 0 1 1 21 11.5z"/></svg></span>官方 LINE</a>
+        <a class="btn" href="https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 12.6a1 1 0 0 1 0 1.4l-1 1-4.2-4.2-8.5 8.5a2 2 0 0 1-2.8-2.8l8.5-8.5L9 3.8l1-1a1 1 0 0 1 1.4 0z"/></svg></span>修繕需求</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E9%8A%93%E6%B2%BB%E5%B7%A5%E7%A8%8B%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF202%E5%B7%B740%E8%99%9F1%E6%A8%93"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>導航</a>
+      </nav>
+    </article>
+
+  </div>
+  <div class="count" id="count"><b>1</b> / 7　左右滑動看更多</div>
+
+  <!-- ═══════════ 作品牆（依案場分組） ═══════════ -->
+  <div class="sec-title">現場<em>紀錄</em></div>
+  <div class="wall-head"><b>永和福和路</b><span>地下室防水・壁癌修復</span><em>8 張</em></div>
+  <div class="wall" data-album="wall1">
+    <figure><img src="wall1_1.jpg" alt="永和福和路 施工紀錄 1" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall1_2.jpg" alt="永和福和路 施工紀錄 2" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall1_3.jpg" alt="永和福和路 施工紀錄 3" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall1_4.jpg" alt="永和福和路 施工紀錄 4" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall1_5.jpg" alt="永和福和路 施工紀錄 5" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall1_6.jpg" alt="永和福和路 施工紀錄 6" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall1_7.jpg" alt="永和福和路 施工紀錄 7" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall1_8.jpg" alt="永和福和路 施工紀錄 8" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+  </div>
+  <div class="wall-head"><b>中和員山路</b><span>科技測漏・管路抓漏</span><em>8 張</em></div>
+  <div class="wall" data-album="wall2">
+    <figure><img src="wall2_1.jpg" alt="中和員山路 施工紀錄 1" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall2_2.jpg" alt="中和員山路 施工紀錄 2" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall2_3.jpg" alt="中和員山路 施工紀錄 3" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall2_4.jpg" alt="中和員山路 施工紀錄 4" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall2_5.jpg" alt="中和員山路 施工紀錄 5" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall2_6.jpg" alt="中和員山路 施工紀錄 6" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall2_7.jpg" alt="中和員山路 施工紀錄 7" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall2_8.jpg" alt="中和員山路 施工紀錄 8" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+  </div>
+  <div class="wall-head"><b>中和中山路</b><span>管道間測漏・防水施作</span><em>8 張</em></div>
+  <div class="wall" data-album="wall3">
+    <figure><img src="wall3_1.jpg" alt="中和中山路 施工紀錄 1" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall3_2.jpg" alt="中和中山路 施工紀錄 2" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall3_3.jpg" alt="中和中山路 施工紀錄 3" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall3_4.jpg" alt="中和中山路 施工紀錄 4" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall3_5.jpg" alt="中和中山路 施工紀錄 5" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall3_6.jpg" alt="中和中山路 施工紀錄 6" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall3_7.jpg" alt="中和中山路 施工紀錄 7" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+    <figure><img src="wall3_8.jpg" alt="中和中山路 施工紀錄 8" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=&quot;ph&quot;>照片</div>'"></figure>
+  </div>
+
+  <!-- ═══════════ 店家資訊 ═══════════ -->
+  <div class="sec-title">VISIT｜<em>聯絡資訊</em></div>
+  <div class="info">
+    <div class="row"><div class="k">電話</div><div><a href="tel:+886983607002">0983-607002</a><br><span class="note">週一～週五 8:00-17:00</span></div></div>
+    <div class="row"><div class="k">LINE</div><div><a data-link="line" href="#">@waterproof888（官方帳號）</a></div></div>
+    <div class="row"><div class="k">地址</div><div><a data-link="map" href="#">新北市永和區仁愛路 202 巷 40 號 1 樓</a><br><span class="note">對面是永和保福宮側面</span></div></div>
+    <a class="btn" data-link="map" href="#"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>導航</a>
+    <details class="more">
+      <summary>更多資訊與連結</summary>
+      <div class="row"><div class="k">Email</div><div><a href="mailto:waterproofs1688@gmail.com">waterproofs1688@gmail.com</a></div></div>
+      
+      <div class="row"><div class="k">統編</div><div class="val">84015359</div></div>
+    <div class="row"><div class="k">連結</div><div><a href="https://www.waterproofs.tw/" target="_blank" rel="noopener">官方網站</a>・<a href="https://quanzhi.pixnet.net/blog" target="_blank" rel="noopener">痞客邦</a>・<a href="https://reurl.cc/KeoXzq" target="_blank" rel="noopener">方格子</a>・<a href="https://livinglife.com.tw/vender/waterproofs" target="_blank" rel="noopener">信義居家</a>・<a href="https://money.udn.com/money/story/5635/9266629" target="_blank" rel="noopener">經濟日報</a>・<a href="https://www.ctee.com.tw/news/20251110701861-431204" target="_blank" rel="noopener">工商時報</a></div></div>
+    <div class="row"><div class="k">社群</div><div class="soc"><a data-link="fb" href="#"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#0866FF"/><path fill="#FFFFFF" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245Z"/></svg>Facebook</a></div></div>
+    </details>
+  </div>
+  <!-- ═══════════ 底部常駐列（sticky） ═══════════ -->
+  <nav class="dock" aria-label="快速聯絡">
+    <a class="btn line" data-link="line" href="https://line.me/R/ti/p/@waterproof888"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6.6" fill="#06C755"/><g transform="translate(3.84 3.84) scale(0.68)"><path fill="#FFFFFF" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></g></svg></span>LINE 諮詢</a>
+    <a class="btn tel" href="tel:+886983607002"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>撥打電話</a>
+  </nav>
+</div><!-- /#pageContent -->
+<!-- CONTENT_END -->  <p class="tip" id="tipText">在 LINE 聊天室貼上這個網址，會自動展開成一張名片圖卡；<br>朋友點開就能看、一鍵加 LINE、直接導航到門市。</p>
+  <pre id="diag"></pre>
+
+  <footer>
+    銓治工程有限公司 SENJI WATERPROOFING　科技測漏・外牆防水・屋頂防水・壁癌修繕<br>
+    新北市永和區仁愛路 202 巷 40 號 1 樓　0983-607002<br>
+    <div id="viewCount" style="display:none"></div>
+    © <span id="y"></span> 銓治工程有限公司. All rights reserved.
+  </footer>
+</div>
+
+<!-- 圖片放大（在 CONTENT 區塊外，rebuild_page.py 不會覆蓋） -->
+<div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="圖片放大">
+  <span class="lb-count" id="lbCount" hidden></span>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="上一張">&#8249;</button>
+  <img id="lightboxImg" class="loaded" alt="">
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="下一張">&#8250;</button>
+  <button class="lb-close" id="lbClose" type="button" aria-label="關閉">&#10005;</button>
+</div>
+
+<!-- LINE LIFF SDK（在 LINE 內開啟時提供 shareTargetPicker） -->
+<script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+<script>
+/* ══════════════════════════════════════════════════════════
+   TODO C：這裡填真實連結（填完整頁所有按鈕自動生效，不用改 HTML）
+   LINE 加好友連結格式：個人帳號 https://line.me/ti/p/~你的ID／官方帳號 https://line.me/R/ti/p/@你的ID
+   ══════════════════════════════════════════════════════════ */
+const LINKS = {
+  line: 'https://line.me/R/ti/p/@waterproof888',
+  map : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('銓治工程 新北市永和區仁愛路202巷40號1樓'),
+  ig  : '',
+  fb  : 'https://www.facebook.com/profile.php?id=100082911653865'
+};
+const SHARE_TITLE = '陳俊岳 Roger Chen｜銓治工程 居家服務部經理';
+const SHARE_TEXT  = '專業工法・細節把關，施工透明・進度掌握。科技測漏・外牆防水・屋頂防水・壁癌修繕｜0983-607002';
+
+document.querySelectorAll('[data-link]').forEach(el=>{
+  const key = el.dataset.link;
+  el.setAttribute('href', LINKS[key] || '#');
+  if(key !== 'tel'){ el.setAttribute('target','_blank'); el.setAttribute('rel','noopener'); }
+});
+
+document.getElementById('y').textContent = new Date().getFullYear();
+window.addEventListener('error', e => diag('❌ JS 錯誤：' + e.message, true));
+window.addEventListener('unhandledrejection', e =>
+  diag('❌ 未處理的錯誤：' + ((e.reason && e.reason.message) || e.reason), true));
+
+/* ══════════════════════════════════════════════════════════
+   LIFF 原生分享（shareTargetPicker）
+   ─ 需要：LINE Login channel + LIFF app，並在 Console 開啟 shareTargetPicker
+   ─ 填入 LIFF_ID 後，在 LINE 內開啟本頁即可把「7 張原生卡片」分享給好友
+   ══════════════════════════════════════════════════════════ */
+const LIFF_ID = '2011946176-a2549LFU';   // 由 client.json 的 links.liff 自動寫入
+/* 帶版本參數：GitHub Pages 對 HTML 送 max-age=600，LINE 內建瀏覽器會吃到舊版；
+   分享專用網址每次改版都換一個沒被快取過的網址，才拿得到最新程式。 */
+/* 分享意圖一定要放在 hash：LINE 轉址頁只有 hash 存在時才會把 query 包進 liff.state，
+   而帶 query 的 liff.line.me 在 iOS 上會被反覆包裝（實測疊到 3989 字元→SDK 初始化卡死）。
+   query 只留版本號，用來破 GitHub Pages 的 10 分鐘快取。 */
+const SHARE_URL = 'https://liff.line.me/2011946176-a2549LFU?share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959&v=2026-12-09-0959#share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959';   // 只有要分享時才走這個網址（那時才會出現 LINE 授權同意畫面）
+/* 乾淨網址（去掉 query 與 hash）。只給 liff.login 的 redirectUri 用：
+   絕對不要把「含 liff.state 的網址」當 redirectUri —— LINE 會再把整個網址包一層
+   liff.state，每登入一輪就再編碼一次（長度指數成長），最後 GitHub Pages 回
+   414 URI Too Long，畫面只剩一行錯誤。實際踩到：按「分享這張名片」就掛。 */
+const CLEAN_URL = location.href.split('?')[0].split('#')[0];
+/* 登入後要回到「分享模式」的固定網址。務必是固定值：LINE 若把含 liff.state 的
+   網址當 redirectUri，每登入一輪就再編碼一次（長度指數成長）→ 414；固定值就算
+   重試也永遠一樣長，而且回來時還記得自己是來分享的。 */
+const SHARE_REDIRECT = CLEAN_URL + '?share=1';
+let liffReady = false, flexPayload = null, forcedShare = false, liffInitP = null;
+let nestedSeen = false;   // 這次載入時網址被 LINE 疊加過
+let navLastAt  = 0;       // 上次導覽到分享頁的時間（時間節流，避免連點造成迴圈）
+let inPlaceInit = 0;      // 按分享時就地 liff.init 的狀態：0 未試／1 進行中／2 已試過（最多一次）
+let shareStarted = false; // 已進入 shareTargetPicker 流程（看門狗看到就不出手）
+/* 共用模式下 payload 抓不到時為 true → 直接中止分享，
+   絕對不要拿「本頁自己的內容」當後備，那會送出別人的名片。 */
+let payloadFailed = false;
+
+/* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
+   LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
+const BUILD = 'b169';
+const PAGE_VER = '2026-12-09-0959'   // 每次改頁面就改這個，用來確認手機拿到的是最新版
+
+/* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
+const INLINE_FLEX = {"type":"flex","altText":"銓治工程｜陳俊岳 ROGER 電子名片","contents":{"type":"carousel","contents":[{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#1F3A68"},"footer":{"backgroundColor":"#E6ECF3"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"從漏水檢測到防水修繕，為您處理滲漏。","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"none"}],"spacing":"md","paddingAll":"14px","backgroundColor":"#1F3A68"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"1 / 6","size":"xs","weight":"regular","color":"#26282B","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-web-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方網站","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"官方網站","uri":"https://www.waterproofs.tw/"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-line-w-v3.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方 LINE","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"官方 LINE","uri":"https://line.me/R/ti/p/@waterproof888"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-repair-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"修繕需求","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"修繕需求","uri":"https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-share-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-a2549LFU?share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959&v=2026-12-09-0959#share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card1-v20.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://roger.cardtaiwan.com/"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#1F3A68"},"footer":{"backgroundColor":"#E6ECF3"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"屋主・房東・房仲・管委會・店家與企業","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"none"}],"spacing":"md","paddingAll":"14px","backgroundColor":"#1F3A68"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"2 / 6","size":"xs","weight":"regular","color":"#26282B","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-web-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方網站","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"官方網站","uri":"https://www.waterproofs.tw/"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-line-w-v3.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方 LINE","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"官方 LINE","uri":"https://line.me/R/ti/p/@waterproof888"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-repair-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"修繕需求","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"修繕需求","uri":"https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-share-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-a2549LFU?share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959&v=2026-12-09-0959#share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card2-v9.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://roger.cardtaiwan.com/"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#1F3A68"},"footer":{"backgroundColor":"#E6ECF3"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"科技測漏・外牆防水・屋頂浴廁・壁癌修繕","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"none"}],"spacing":"md","paddingAll":"14px","backgroundColor":"#1F3A68"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"3 / 6","size":"xs","weight":"regular","color":"#26282B","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-web-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方網站","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"官方網站","uri":"https://www.waterproofs.tw/"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-line-w-v3.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方 LINE","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"官方 LINE","uri":"https://line.me/R/ti/p/@waterproof888"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-repair-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"修繕需求","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"修繕需求","uri":"https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-share-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-a2549LFU?share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959&v=2026-12-09-0959#share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card3-v9.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://roger.cardtaiwan.com/"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#1F3A68"},"footer":{"backgroundColor":"#E6ECF3"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"信義居家認證・丙級防水技術士・工程實績","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"none"}],"spacing":"md","paddingAll":"14px","backgroundColor":"#1F3A68"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"4 / 6","size":"xs","weight":"regular","color":"#26282B","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-web-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方網站","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"官方網站","uri":"https://www.waterproofs.tw/"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-line-w-v3.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方 LINE","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"官方 LINE","uri":"https://line.me/R/ti/p/@waterproof888"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-repair-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"修繕需求","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"修繕需求","uri":"https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-share-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-a2549LFU?share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959&v=2026-12-09-0959#share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card4-v10.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://roger.cardtaiwan.com/"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#1F3A68"},"footer":{"backgroundColor":"#E6ECF3"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"透明流程、責任保固，交付都說得清楚。","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"none"}],"spacing":"md","paddingAll":"14px","backgroundColor":"#1F3A68"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"5 / 6","size":"xs","weight":"regular","color":"#26282B","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-web-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方網站","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"官方網站","uri":"https://www.waterproofs.tw/"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-line-w-v3.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方 LINE","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"官方 LINE","uri":"https://line.me/R/ti/p/@waterproof888"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-repair-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"修繕需求","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"修繕需求","uri":"https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-share-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-a2549LFU?share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959&v=2026-12-09-0959#share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card5-v8.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://roger.cardtaiwan.com/"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#E6ECF3"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"聯絡銓治工程","size":"xl","weight":"bold","color":"#1F3A68","wrap":true,"margin":"none"},{"type":"text","text":"傳現場照片給我們，先了解再安排勘查","size":"xs","weight":"bold","color":"#1B6DB7","wrap":true,"margin":"xs"},{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"horizontal","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/flex-tel-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"0983-607002","size":"md","weight":"bold","color":"#FFFFFF","wrap":true,"flex":7}],"spacing":"sm","alignItems":"center"},{"type":"separator","margin":"lg","color":"#3A527A"},{"type":"box","layout":"horizontal","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/flex-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"@waterproof888","size":"md","weight":"bold","color":"#FFFFFF","wrap":true,"flex":7}],"spacing":"sm","alignItems":"center"},{"type":"separator","margin":"lg","color":"#3A527A"},{"type":"box","layout":"horizontal","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/flex-mail-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"waterproofs1688@gmail.com","size":"md","weight":"regular","color":"#FFFFFF","wrap":true,"flex":7}],"spacing":"sm","alignItems":"center"},{"type":"separator","margin":"lg","color":"#3A527A"},{"type":"box","layout":"horizontal","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/flex-map-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"新北市永和區仁愛路 202 巷 40 號 1 樓（對面是永和保福宮側面）","size":"md","weight":"regular","color":"#FFFFFF","wrap":true,"flex":7}],"spacing":"sm","alignItems":"center"},{"type":"separator","margin":"lg","color":"#3A527A"},{"type":"box","layout":"horizontal","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/flex-clock-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"週一～週五 8:00-17:00","size":"md","weight":"regular","color":"#FFFFFF","wrap":true,"flex":7}],"spacing":"sm","alignItems":"center"}],"spacing":"none","margin":"md","paddingAll":"14px","backgroundColor":"#1F3A68","cornerRadius":"20px"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/flex-map-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"導航到門市","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"導航到門市","uri":"https://www.google.com/maps/search/?api=1&query=%E9%8A%93%E6%B2%BB%E5%B7%A5%E7%A8%8B%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF202%E5%B7%B740%E8%99%9F1%E6%A8%93"}}],"spacing":"none","margin":"md"}],"spacing":"lg","paddingAll":"16px","backgroundColor":"#E6ECF3"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"6 / 6","size":"xs","weight":"regular","color":"#26282B","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-web-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方網站","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"官方網站","uri":"https://www.waterproofs.tw/"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-line-w-v3.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"官方 LINE","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"官方 LINE","uri":"https://line.me/R/ti/p/@waterproof888"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-repair-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"修繕需求","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#435A80","endColor":"#182D51"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#596D8F","action":{"type":"uri","label":"修繕需求","uri":"https://dev.taskgo.com.tw/repair-intake/DB8ILrnt61Z59dzoQA8NNb1JA6PhA4HrY2LTetRGu2I?ref=NG0WQ5naoGE"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://roger.cardtaiwan.com/img/icon-share-v2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3F84C3","endColor":"#15558F"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#5693CA","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-a2549LFU?share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959&v=2026-12-09-0959#share=1&src=https://roger.cardtaiwan.com/flex-cards.json?v=2026-12-09-0959"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"}}]}};
+/* ═══════ FLEX_PAYLOAD_END ═══════ */
+
+/* ═══════ F_CANDIDATE_START（由 build_flex.py 自動寫入，勿手改）═══════ */
+const INLINE_F1 = {"type":"flex","altText":"F1 無圖版","contents":{"type":"carousel","contents":[{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"陳俊岳 ROGER","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 陳俊岳 ROGER｜銓治工程 居家服務部經理｜長溢鑽石分會領頭羊\n· 專業工法・細節把關\n· 施工透明・進度掌握","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們專為誰服務","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們專為誰服務\n· 有漏水、壁癌困擾的屋主\n· 需要修繕出租物件的房東\n· 協助買賣屋修繕的房仲夥伴\n· 規劃公共區域修繕的社區管委會\n· 有防水修繕需求的店家與企業","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們能為你做什麼","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們能為你做什麼\n· 科技測漏：透過科技檢測設備與現場測試，協助釐清滲漏來源。\n· 外牆防水：針對外牆、窗框及接縫滲水，規劃修繕方案。\n· 屋頂與浴廁防水：依現場狀況及使用需求，安排防水整修。\n· 室內止漏與壁癌修繕：處理滲漏及受損牆面，安排後續復原。","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"為什麼選擇銓治？","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 為什麼選擇銓治？\n· 信義房屋漏水保固廠商・信義居家認證合作廠商\n· 專業團隊累積超過 20 年防水抓漏經驗\n· 營建防水丙級技術士・CRAA 工業繩索技術員 Level-1\n· 公共工程實績：兩廳院、都發局新州屋、上市集團屋頂外牆","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"從檢測到完工，五步說清楚","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 從檢測到完工，五步說清楚\n· 需求諮詢：提供漏水位置、發生情況及現場照片。\n· 現場勘查：了解現場狀況，評估是否需要進一步檢測。\n· 方案報價：說明施工範圍、處理方式、工程費用與預估工期。\n· 排程施工：確認報價後安排施作，主動回報施工進度。\n· 完工交付：確認施作成果，提供約定的工程文件與保固說明。","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"聯絡銓治工程","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 聯絡銓治工程\n· 電話 0983-607002\n· LINE @waterproof888\n· 新北市永和區仁愛路 202 巷 40 號 1 樓\n· 週一～週五 8:00-17:00","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"}}]}};
+const INLINE_F2 = {"type":"flex","altText":"F2 有圖版","contents":{"type":"carousel","contents":[{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"陳俊岳 ROGER","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 陳俊岳 ROGER｜銓治工程 居家服務部經理｜長溢鑽石分會領頭羊\n· 專業工法・細節把關\n· 施工透明・進度掌握","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card1-v20.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們專為誰服務","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們專為誰服務\n· 有漏水、壁癌困擾的屋主\n· 需要修繕出租物件的房東\n· 協助買賣屋修繕的房仲夥伴\n· 規劃公共區域修繕的社區管委會\n· 有防水修繕需求的店家與企業","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card2-v9.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們能為你做什麼","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們能為你做什麼\n· 科技測漏：透過科技檢測設備與現場測試，協助釐清滲漏來源。\n· 外牆防水：針對外牆、窗框及接縫滲水，規劃修繕方案。\n· 屋頂與浴廁防水：依現場狀況及使用需求，安排防水整修。\n· 室內止漏與壁癌修繕：處理滲漏及受損牆面，安排後續復原。","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card3-v9.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"為什麼選擇銓治？","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 為什麼選擇銓治？\n· 信義房屋漏水保固廠商・信義居家認證合作廠商\n· 專業團隊累積超過 20 年防水抓漏經驗\n· 營建防水丙級技術士・CRAA 工業繩索技術員 Level-1\n· 公共工程實績：兩廳院、都發局新州屋、上市集團屋頂外牆","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card4-v10.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"從檢測到完工，五步說清楚","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 從檢測到完工，五步說清楚\n· 需求諮詢：提供漏水位置、發生情況及現場照片。\n· 現場勘查：了解現場狀況，評估是否需要進一步檢測。\n· 方案報價：說明施工範圍、處理方式、工程費用與預估工期。\n· 排程施工：確認報價後安排施作，主動回報施工進度。\n· 完工交付：確認施作成果，提供約定的工程文件與保固說明。","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"},"hero":{"type":"image","url":"https://roger.cardtaiwan.com/img/card5-v8.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#1F3A68"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"聯絡銓治工程","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 聯絡銓治工程\n· 電話 0983-607002\n· LINE @waterproof888\n· 新北市永和區仁愛路 202 巷 40 號 1 樓\n· 週一～週五 8:00-17:00","size":"sm","weight":"regular","color":"#B4C4D8","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢修繕","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#1B6DB7","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢修繕","uri":"https://line.me/R/ti/p/@waterproof888"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#1F3A68"}}]}};
+const H43 = {"card1-v20.jpg":"card1-v20_43.jpg","card5-v8.jpg":"card5-v8_43.jpg"};
+/* ═══════ F_CANDIDATE_END ═══════ */
+
+/* ── 診斷面板：?debug=1 強制顯示；沒加參數時只在出錯時顯示 ── */
+const DEBUG = /debug=1/.test(decodeURIComponent(location.search));
+const diagEl = document.getElementById('diag');
+const ssDiagEl = document.getElementById('ssDiag');   // 分享模式下的黑框
+
+/* 送出用的 payload：加 ?h=43 就用 4:3 較矮版 hero（3:4 海報在手機上很高，
+   卡片下半部要往下滑才看得到；4:3 一眼看到全部） */
+function payloadForSend(){
+  if(!flexPayload) return null;
+  const q = decodeURIComponent(location.search);
+  if(!/h=43/.test(q)) return flexPayload;
+  const p = JSON.parse(JSON.stringify(flexPayload));
+  (p.contents.contents || []).forEach(b => {
+    /* 只有 client.json 有定義 variant 的頁才有 _43 圖（H43 由 build_flex.py 產生），
+       其餘維持 3:4，避免指向不存在的圖；舊版頁面沒有 H43 → 一律不改寫 */
+    if(typeof H43 === 'undefined' || !b.hero || !b.hero.url) return;
+    const i = b.hero.url.lastIndexOf('/');
+    const to = H43[b.hero.url.slice(i + 1)];
+    if(to){
+      b.hero.url = b.hero.url.slice(0, i + 1) + to;
+      b.hero.aspectRatio = '4:3';
+    }
+  });
+  return p;
+}
+function diag(msg, bad){
+  if(DEBUG) diagEl.classList.add('show');   /* 網頁最下面的 log 只在 ?debug=1 出現 */
+  const line = (bad ? '<span class="bad">✗ ' : '· ') + String(msg).replace(/</g,'&lt;') + (bad ? '</span>' : '') + '\n';
+  diagEl.innerHTML += line;
+  // 分享模式下網站內容是隱藏的，所以黑框要同步顯示在分享畫面上
+  if(ssDiagEl){
+    ssDiagEl.innerHTML += line;
+    if(DEBUG) ssDiagEl.style.display = 'block';
+  }
+}
+
+/* ── 分享模式的自救診斷：不能讓使用者看到空白，也永遠不要一直等 ──
+   在分享模式下若 5 秒內 LIFF 沒起來，就把原因直接寫在畫面上。 */
+function shareModeSelfCheck(){
+  const ssTip = document.getElementById('ssTip');
+  const ssBtn = document.getElementById('ssBtn');
+  let q = location.search + (location.hash || '');
+  try{ q = decodeURIComponent(location.search) + decodeURIComponent(location.hash || ''); }catch(e){}
+  const inLine = /Line\/[\d.]+/i.test(navigator.userAgent);
+  const seenShare = q.indexOf('share=1') !== -1;
+  let src = '';
+  try{ src = getParam('src'); }catch(e){}
+
+  diag('──── 自助診斷（分享模式 5 秒未啟動）────');
+  diag('・在 LINE 內開啟：' + (inLine ? '是' : '否 ← 這就是問題，請用 LINE 開啟'));
+  diag('・收到的網址：' + location.search + (location.hash || ''));
+  diag('・偵測到 share=1：' + (seenShare ? '是' : '否 ← 參數被吃掉了'));
+  diag('・取到的 src：' + (src || '（無）'));
+  diag('・LIFF_ID：' + LIFF_ID);
+  diag('・LINE 版本：' + ((navigator.userAgent.match(/Line\/[\d.]+/) || ['（不在 LINE 內）'])[0]));
+
+  // 按鈕實際落點：用來判斷「有沒有固定在畫面底部」
+  const bar = document.querySelector('#shareScreen .ss-bar');
+  if(bar){
+    const r = bar.getBoundingClientRect();
+    const cs = getComputedStyle(bar);
+    diag('・CTA 條：position=' + cs.position
+         + '｜top=' + Math.round(r.top) + '｜bottom=' + Math.round(r.bottom)
+         + '｜畫面高=' + window.innerHeight
+         + '｜差=' + Math.round(window.innerHeight - r.bottom));
+  }else{
+    diag('・找不到 .ss-bar（HTML 可能還是舊版）');
+  }
+
+  if(liffReady){
+    diag('（LIFF 已就緒，可直接按下方按鈕）');
+    if(ssTip) ssTip.innerHTML = '請按下方按鈕選擇分享對象';
+  }else if(!inLine){
+    if(ssTip) ssTip.innerHTML = '這個頁面必須在 <b>LINE 裡面</b>開啟才能分享。<br>'
+      + '請把連結貼進 LINE 的聊天室，再從聊天室點開。';
+  }else if(!seenShare){
+    if(ssTip) ssTip.innerHTML = '這個連結沒有帶到分享參數（被 LINE 的轉址吃掉了）。<br>'
+      + '這是已知問題，已回報處理。';
+  }else{
+    if(ssTip) ssTip.innerHTML = '分享功能沒有啟動。<br>'
+      + '如果是把「頁面網址」貼進來開啟的，請改用卡片上的圖片，或這個連結：<br>'
+      + '<small>https://liff.line.me/' + LIFF_ID + '?share=1</small>';
+  }
+}
+
+if(document.documentElement.classList.contains('share-mode')){
+  setTimeout(shareModeSelfCheck, 5000);
+}
+
+/* ── 分享模式看門狗：share=1 進來 6 秒後 LIFF 仍沒起來，就換成可用的備援，
+   不讓使用者一直盯著「分享功能正在開啟，請稍等一下。」。
+   已經在分享（或已分享完）就不出手；看名片模式（沒有 share=1）完全不受影響。 */
+(function(){
+  let q = location.search + (location.hash || '');
+  try{ q = decodeURIComponent(q); }catch(e){}
+  if(q.indexOf('share=1') === -1) return;
+  setTimeout(function(){
+    if(liffReady || shareStarted) return;
+    diag('看門狗：分享模式 6 秒後 LIFF 仍未就緒 → 改用備援', true);
+    if(!/Line\/[\d.]+/i.test(navigator.userAgent)) showOpenInLine();
+    else shareLinkFallback('LIFF 初始化逾時');
+  }, 6000);
+})();
+
+/* 讀 query 參數。LIFF 會把原始 query 包進 liff.state，所以整串解碼後再找；
+   若拿到的值還是編碼過的（%3A%2F%2F…）就再解一次。 */
+function getParam(name){
+  const q = decodeURIComponent(location.search) + '&' + decodeURIComponent(location.hash || '');
+  const m = q.match(new RegExp('[?&]' + name + '=([^&#]*)'));
+  if(!m) return '';
+  let v = m[1];
+  if(!/^https?:/i.test(v)){ try{ v = decodeURIComponent(v); }catch(e){} }
+  return v;
+}
+
+(async function initLiff(){
+  // ── 刻意「不做」的事：不要自動把頁面網址轉成 liff.line.me 網址。
+  //    實測（iOS / LINE 26.x）LINE 開 LIFF 時「不一定」會帶 liff.state 或
+  //    liff.referrer，因此無法可靠判斷「我是不是已經在 LIFF 裡」，
+  //    自動轉址就會變成無限重導迴圈（實際踩到過）。
+  //    正確做法：卡片一律使用 liff.line.me 網址（build_flex.py 產生的就是）。
+  //    使用者若自己貼了頁面網址，就讓下方的自助診斷告訴他該用哪個連結。
+
+  // ── 共用模式（?src=<客戶的 flex-cards.json 網址>）──
+  // 卡片按鈕帶上對方那份 payload 的網址，這裡抓回來當「這次要分享的內容」。
+  // 好處：所有客戶共用同一組 LIFF，買家不必自己去 LINE 控制台申請。
+  // GitHub Pages 回應 Access-Control-Allow-Origin: *，所以跨網域讀取沒問題。
+  // ── 自我修復：LINE 的 LIFF 轉址會把「上一個網址」再包進 liff.state；若中途又要求
+  //    登入／同意，每一輪都會再編碼一次（長度指數成長）→ 最後 414 URI Too Long。
+  //    發現被疊過（或網址已經過長）就先還原成乾淨網址，避免繼續往上疊。
+  const _rawQ0 = decodeURIComponent(location.search + (location.hash || ''));
+  const _stateN = (location.search.match(/liff\.state=/g) || []).length;
+  // 注意：正常的 LIFF 啟動網址本來就會帶 access_token + context_token（光 context_token
+  // 就約 2500 字元，整條約 3300），所以不能用「> 3000」判斷疊加（真機實測會誤判、讓分享鈕失效）。
+  // 只有 liff.state 真的出現 2 次以上，或長度遠超正常值（> 12000；8000 實測正常、20000 已 414）才算。
+  if(_stateN >= 2 || location.href.length > 12000){
+    // 只記錄，不要在 init 之前動網址：LIFF SDK 需要原本的 liff.state 才拿得到啟動上下文，
+    // 先洗掉會讓 liff.init() 永遠不 resolve（真機實測：完全沒有 init OK / init 失敗 的 log）。
+    diag('網址被 liff.state 疊加（liff.state ' + _stateN + ' 次、' + location.href.length + ' 字元）→ 本次不動網址，讓 SDK 自己處理', true);
+    if(_rawQ0.indexOf('share=1') !== -1) forcedShare = true;   // 還原後仍要維持分享模式
+    nestedSeen = true;
+  }
+
+  const srcParam = getParam('src');
+  const pageParam = getParam('page');
+  if(srcParam){
+    try{
+      const r = await fetch(srcParam, { cache: 'no-store' });
+      if(r.ok){
+        flexPayload = await r.json();
+        diag('payload 來源：共用模式 → ' + srcParam);
+      }else{
+        diag('共用模式讀取失敗（HTTP ' + r.status + '）', true);
+      }
+    }catch(e){
+      diag('共用模式讀取失敗：' + (e && e.message || e), true);
+    }
+    if(!flexPayload){
+      payloadFailed = true;
+      diag('→ 這次「不會」送出卡片（寧可失敗，也不要送成別人的名片）', true);
+    }
+  }else{
+    // 卡片：優先使用頁面內嵌的 payload（不可能被快取成舊版）；沒有才去抓檔案
+      if(INLINE_FLEX){
+      flexPayload = INLINE_FLEX;
+      diag('payload 來源：內嵌在頁面（最新）');
+    }else{
+      try{
+        const r = await fetch('flex-cards.json?b=' + BUILD, { cache: 'no-store' });
+        if(r.ok) flexPayload = await r.json();
+        diag('payload 來源：外部檔案（' + BUILD + '）');
+      }catch(e){ /* 用 file:// 開啟時讀不到，屬正常 */ }
+    }
+  }
+
+  // ── 「看名片頁」模式（?src=…&page=<客戶名片頁的網址>）──
+  //    把客戶自己那份名片頁的內容抓進來顯示，收件者就看得完整內容。
+  //    刻意「不 await」：那頁是整份 HTML（約 120KB），若等它回來才初始化 LIFF，
+  //    「分享這張名片」按鈕會有一段空窗期按了沒反應（實際踩到過）。
+  if(pageParam){
+    (async function loadPageContent(){
+      try{
+        const base = pageParam.replace(/\/?$/, '/');
+        const r = await fetch(base + 'index.html?b=' + BUILD, { cache: 'no-store' });
+        if(!r.ok){ diag('名片頁內容載入失敗 HTTP ' + r.status, true); return; }
+        const html = await r.text();
+        const m = html.match(/<!-- CONTENT_START -->([\s\S]*?)<!-- CONTENT_END -->/);
+        const host = document.getElementById('pageContent');
+        if(!m || !host){
+          diag('名片頁內容：找不到內容區塊（客戶頁可能是舊版模板）', true); return;
+        }
+        // 客戶頁的內容自己包了一層 <div id="pageContent">，用 DOM 拆掉（避免重複 id）
+        const tmp = document.createElement('div');
+        tmp.innerHTML = m[1];
+        const box = tmp.querySelector('#pageContent');
+        // 相對路徑的圖片／連結改成絕對（否則會指向中繼頁自己的網域）
+        host.innerHTML = (box ? box.innerHTML : m[1]).replace(
+          /\b(src|href)="(?!https?:|data:|mailto:|tel:|#)([^"]*)"/g,
+          (s, a, u) => a + '="' + base + u + '"');
+        bindRail();
+        diag('名片頁內容：已載入 ' + base);
+      }catch(e){ diag('名片頁內容載入失敗：' + (e && e.message || e), true); }
+    })();
+  }
+
+  // 指紋檢查：只驗 button（文字的 margin 是正常的）
+  if(flexPayload){
+    const bad = [];
+    (function walk(node){
+      if(!node || typeof node !== 'object') return;
+      if(node.type === 'button') ['height','margin','scaling'].forEach(k => { if(k in node) bad.push(k); });
+      Object.values(node).forEach(walk);
+    })(flexPayload);
+    const n = flexPayload.contents.contents.length;
+    diag('payload：' + n + ' 張卡｜按鈕屬性 ' +
+         (bad.length ? '含 ' + [...new Set(bad)].join('/') + ' → 會被 LINE 丟掉！' : '乾淨'), bad.length > 0);
+  }
+
+  // 環境指紋：LINE 版本不同，支援的 Flex 屬性也不同（舊版可能整則不渲染）
+  const ua = navigator.userAgent;
+  const lineVer = (ua.match(/Line\/([\d.]+)/i) || [])[1] || '（抓不到，可能是外部瀏覽器）';
+  diag('LINE App 版本：' + lineVer + '｜LIFF SDK：' + (window.liff && liff.getVersion ? liff.getVersion() : '?')
+       + '｜OS：' + (ua.match(/\((iPhone|iPad|Android)[^)]*/) || ['未知'])[0].slice(0,40));
+
+  if(LIFF_ID.indexOf('【') === 0) return;
+  if(!window.liff){ diag('LIFF SDK 沒載入（可能是網路或被封鎖）', true); return; }
+  diag('頁面版本：' + PAGE_VER);
+  diag('載入時網址長度：' + location.href.length + ' 字元｜liff.state 出現 ' + ((location.search.match(/liff\.state=/g) || []).length) + ' 次');
+  if(DEBUG) diag('debug 模式：' + location.href);
+
+  // ── 只有「真的要分享」才初始化 LIFF（?share=1）──
+  //    官方流程（LIFF 文件「Opening a LIFF app」）：存取 LIFF URL → 若需要授權 →
+  //    先出現 channel 同意畫面 → 才開 App；同意畫面顯示的項目＝Console 的 Scope。
+  //    所以「看名片」一律走一般網址、且不呼叫 liff.init()，收件者就完全不會看到授權頁；
+  //    要分享時才轉往 liff.line.me（?share=1），那時才需要授權（同一個人只問一次）。
+  const inLineApp = /Line\/[\d.]+/i.test(navigator.userAgent) || /liff\.state=/.test(location.search);
+  let pendingShare = false;
+  try{ pendingShare = sessionStorage.getItem('pendingShare') === '1'; }catch(e){}
+  const wantShare = forcedShare || pendingShare
+                    || decodeURIComponent(location.search + (location.hash || '')).indexOf('share=1') !== -1;
+  if(!inLineApp){
+    document.getElementById('tipText').innerHTML =
+      '小提示：<b>用 LINE 開啟這個連結</b>，才能把整組卡片原生分享給朋友；<br>在一般瀏覽器只能複製網址。';
+    return;
+  }
+  if(!wantShare){
+    document.getElementById('tipText').innerHTML =
+      '這是名片網頁，往下滑就看得到全部內容。<br>想分享給朋友，按最上面那顆「分享這張名片」。';
+    diag('看名片模式：不初始化 LIFF（避免跳 LINE 授權同意畫面）');
+    try{ localStorage.removeItem('shareTry'); }catch(e){}
+    try{ sessionStorage.removeItem('pendingShare'); }catch(e){}
+    return;
+  }
+
+  try{
+    liffInitP = liff.init({ liffId: LIFF_ID });   // 存起來：按鈕路徑不可 await（會吃掉手勢）
+    await liffInitP;
+    liffReady = true;
+    if(nestedSeen){
+      try{ history.replaceState(null, '', CLEAN_URL + '?v=2026-10-19b#share=1'); }catch(e){}
+      diag('初始化完成，已把網址正規化');
+    }
+
+    const inLine = liff.isInClient();
+    diag('liff.init OK｜inClient=' + inLine + '｜loggedIn=' + liff.isLoggedIn()
+         + '｜shareTargetPicker=' + (liff.isApiAvailable ? liff.isApiAvailable('shareTargetPicker') : 'n/a')
+         + '｜payload=' + (flexPayload ? flexPayload.contents.contents.length + ' 張卡' : '未載入'), true);
+    // 從卡片上的「分享給好友」按鈕進來（?share=1）
+    // 注意：LIFF 會把原始 query 包進 liff.state，所以兩種都判斷
+    // 分享意圖可能在 query 也可能在 hash（LINE 轉址只有 hash 存在時才保留參數）
+    const raw = decodeURIComponent(location.search + (location.hash || ''));
+    const fromCard = raw.indexOf('share=1') !== -1 || pendingShare;
+    if(inLine && fromCard && !nestedSeen){
+      try{ sessionStorage.removeItem('pendingShare'); }catch(e){}
+      const btn = document.getElementById('shareBtn');
+      btn.textContent = '📤 我要分享給好友';
+      btn.classList.add('hint');            // 置頂按鈕加呼吸光，直接引導點它
+      autoShare();                          // 自動彈出分享選擇器（此時畫面只有分享畫面）
+    }else if(inLine && nestedSeen){
+      diag('網址曾被疊加 → 跳過自動分享，只等使用者按按鈕');
+      const tipEl = document.getElementById('tipText');
+      if(tipEl) tipEl.textContent = '請按下方按鈕選擇分享對象。';
+    }else if(inLine){
+      document.getElementById('tipText').innerHTML =
+        '你正在 LINE 裡開啟名片。<br>按最上面那顆按鈕，卡片就會以你的名義傳給朋友，對方也能再往下傳。';
+    }
+    // （已移除「直接傳到這個聊天室」按鈕：功能與分享選擇器重複，
+    //   且只在一對一聊天室出現，容易讓使用者困惑）
+  }catch(e){
+    diag('liff.init 失敗：' + (e && (e.message || e.code) || e), true);
+    diag('→ channel 若仍在 Developing，需把該 LINE 帳號加成 Tester 或發佈 channel', true);
+  }
+})();
+
+/* 另一條路：liff.sendMessages() —— 不經分享選擇器，
+   直接把卡片送進「你當下打開 LIFF 的那個一對一聊天室」。
+   用法：把 liff.line.me 連結貼到跟對方的聊天室，點開後按這顆按鈕。 */
+async function sendToChat(){
+  diag('👆 直接傳送按鈕被按下');
+  try{
+    const ctx = liff.getContext ? liff.getContext() : null;
+    diag('聊天室類型：' + (ctx && ctx.type || '未知'));
+    const q2 = decodeURIComponent(location.search);
+    let messages;
+    if(/which=b1/.test(q2)){
+      // 只送正式版的第 1 張卡（單張、非輪播）
+      const b = JSON.parse(JSON.stringify(flexPayload)).contents.contents[0];
+      messages = [{ type:'flex', altText:'b1 單張正式卡', contents: b }];
+      diag('本次送：正式版第 1 張卡（單張）');
+    }else if(/which=f1/.test(q2)){
+      messages = [ INLINE_F1 ];  diag('本次送：F1（7 張、無圖、3 顆按鈕）');
+    }else if(/which=f2/.test(q2)){
+      messages = [ INLINE_F2 ];  diag('本次送：F2（7 張、有圖、3 顆按鈕）');
+    }else if(/minisend=1/.test(q2)){
+      messages = [{ type:'flex', altText:'極簡小卡', contents:{ type:'bubble',
+        body:{ type:'box', layout:'vertical', contents:[
+          { type:'text', text:'極簡小卡（sendMessages 對照）', weight:'bold' },
+          { type:'text', text:'看到這張＝sendMessages 可用', size:'sm', wrap:true } ]},
+        footer:{ type:'box', layout:'vertical', contents:[
+          { type:'button', style:'primary', action:{ type:'uri', label:'官方網站', uri: LINKS.site } } ]}}}];
+      diag('本次送：極簡小卡（對照）');
+    }else{
+      messages = [payloadForSend()];
+      diag('本次送：完整 7 張卡片');
+    }
+    await liff.sendMessages(messages);
+    diag('sendMessages 成功：卡片已送進這個聊天室');
+    document.getElementById('tipText').textContent = '✅ 已直接把卡片送進這個聊天室';
+  }catch(e){
+    diag('sendMessages 失敗：' + (e && (e.message || e.code) || e), true);
+  }
+}
+
+/* 分享畫面上的大按鈕：防重複觸發 + 按下的觸感回饋
+   （LINE 內建瀏覽器的 :active 不可靠，所以用 JS 補 class） */
+let shareFired = false;
+async function fireShare(){
+  const b = document.getElementById('ssBtn');
+  if(shareFired) return;                    /* 只防同一瞬間連點兩次 */
+  shareFired = true;
+  if(b){ b.classList.add('is-pressed','is-busy'); b.textContent = '開啟中…'; }
+  try{ if(navigator.vibrate) navigator.vibrate(12); }catch(e){}   /* 手機震一下（Android 支援） */
+  try{ await shareCard(); }catch(e){ diag('分享流程出錯：' + (e && (e.message||e)), true); }
+  /* 選擇器關閉（送出或取消）後就重新開放 —— 不然按鈕只會作用一次，
+     而畫面上卻寫著「再試一次」，那是在騙使用者 */
+  shareFired = false;
+  if(b){ b.classList.remove('is-pressed','is-busy'); b.textContent = '📤 選擇分享對象'; }
+}
+
+/* 手指按下／放開時即時回饋（連還沒放開都看得到下陷） */
+(function(){
+  const b = document.getElementById('ssBtn');
+  if(!b) return;
+  const down = () => { if(!shareFired) b.classList.add('is-pressed'); };
+  const up   = () => { if(!shareFired) b.classList.remove('is-pressed'); };
+  ['pointerdown','touchstart'].forEach(e => b.addEventListener(e, down, {passive:true}));
+  ['pointerup','pointercancel','touchend','touchcancel','pointerleave','blur']
+    .forEach(e => b.addEventListener(e, up, {passive:true}));
+})();
+
+/* 從卡片上的「分享給好友」按鈕進來時（?share=1），自動彈出分享對象選擇器，
+   使用者幾乎看不到這一頁。若 LINE 端要求必須由點擊觸發，就退回手動按鈕。 */
+async function autoShare(){
+  try{
+    diag('自動分享模式：嘗試直接開啟分享對象選擇器');
+    await new Promise(r => setTimeout(r, 200));
+    await shareCard();
+    diag('自動分享：已呼叫 shareTargetPicker');
+  }catch(e){
+    diag('自動分享失敗（改用上方按鈕）：' + (e && (e.message || e.code) || e), true);
+    document.getElementById('tipText').innerHTML =
+      '請按<b>最上面</b>那顆按鈕，選一個朋友或群組送出。';
+  }
+  document.documentElement.classList.remove('share-wait');
+}
+setTimeout(function(){ document.documentElement.classList.remove('share-wait'); }, 5000);
+
+/* 分享流程結束後把這一頁關掉（這是 LIFF 的流程頁，不該讓分享者停留在這裡）。
+   只有真的在 LINE 內才呼叫；外部瀏覽器或舊版 LINE 失敗就安靜忽略。 */
+function closeSoon(ms){
+  setTimeout(function(){
+    try{
+      if(window.liff && liff.isInClient && liff.isInClient() && liff.closeWindow){
+        diag('分享流程結束 → 關閉這一頁');
+        liff.closeWindow();
+      }
+    }catch(e){ diag('關閉這一頁失敗：' + (e && (e.message || e)), true); }
+  }, ms || 800);
+}
+
+/* 連結分享備援：原生卡片分享失敗時，至少能把名片網址傳出去。
+   順序：系統分享選單 → 複製網址 → 直接把網址顯示在畫面上。 */
+async function shareLinkFallback(reason){
+  diag('改用連結分享（原因：' + reason + '）', true);
+  const tip = document.getElementById('tipText');
+  const url = CLEAN_URL;
+  const data = { title: SHARE_TITLE, text: SHARE_TEXT, url: url };
+  try{
+    if(navigator.share){
+      diag('開啟系統分享選單');
+      await navigator.share(data);
+      if(tip) tip.textContent = '已開啟分享選單。';
+      closeSoon(1200);
+      return;
+    }
+  }catch(e){ diag('系統分享選單失敗：' + (e && e.message || e), true); }
+  try{
+    await navigator.clipboard.writeText(url);
+    if(tip) tip.textContent = '已複製名片網址，貼到聊天室就能傳給朋友。';
+    diag('已複製名片網址：' + url);
+    closeSoon(1800);
+    return;
+  }catch(e){ diag('複製失敗：' + (e && e.message || e), true); }
+  if(tip) tip.textContent = '請手動複製這個網址傳給朋友：' + url;
+}
+
+/* 外部瀏覽器（Safari／Chrome 等，不在 LINE 裡）：選擇器不可能運作。
+   不退回系統分享選單（那送出去是連結、不是原生卡片），
+   改顯示一顆真正的連結讓使用者自己點：iOS 的 Universal Link 只認真人點擊，
+   用 JS 的 location.href 不會啟動 LINE App。 */
+function showOpenInLine(){
+  document.documentElement.classList.add('share-mode');
+  document.documentElement.classList.remove('share-wait');
+  const ssTip = document.getElementById('ssTip');
+  if(ssTip) ssTip.innerHTML = '這個分享功能只能在 LINE 裡使用。<br>'
+    + '請按下面的按鈕，會自動用 LINE 開啟，就能選朋友或群組送出名片。';
+  const bar = document.querySelector('#shareScreen .ss-bar');
+  if(bar){
+    // 不加 target（Universal Link 加 target=_blank 會失效）
+    bar.innerHTML = '<a class="ss-openline" href="' + SHARE_URL + '" rel="noopener">💬 用 LINE 開啟並分享</a>'
+      + '<button id="ssLinkBtn" onclick="shareLinkFallback(\'使用者選擇\')">🔗 改用連結分享</button>';
+  }
+  diag('偵測到外部瀏覽器（非 LINE）→ 顯示用 LINE 開啟按鈕', true);
+}
+
+async function shareCard(){
+  diag('👆 分享按鈕被按下（' + new Date().toLocaleTimeString() + '）');
+  const tip = document.getElementById('tipText');
+
+  if(payloadFailed){
+    diag('❌ 要分享的卡片內容沒抓到，已中止（避免送成別人的名片）', true);
+    if(tip) tip.textContent = '卡片內容載入失敗，請關掉重開，或請對方重新傳一次連結。';
+    await shareLinkFallback('卡片內容載入失敗');
+    return;
+  }
+
+  // 0) 還沒初始化 LIFF → 先試「就地初始化」
+  //    在 LINE 內就地 liff.init() 是最穩的路：不必再導覽一次，也就不會遇到
+  //    LIFF-to-LIFF 轉換的怪事，也不會讓網址被 liff.state 疊加（曾撐爆成 414）。
+  //    就地失敗才退一步導覽到分享專用網址（有守衛，不會無限轉）。
+  const inShareMode = decodeURIComponent(location.search + (location.hash || '')).indexOf('share=1') !== -1;
+  const inLineApp = /Line\/[\d.]+/i.test(navigator.userAgent);
+  if(!liffReady && inLineApp){
+    // ── 先試就地初始化（只在使用者按分享時才做；看名片載入時絕不 init）──
+    //    從 LIFF 內再導覽到同一個 LIFF URL（LIFF-to-LIFF）真機實測會卡死，
+    //    所以先就地 liff.init()，4 秒內成功且確定在 LINE 內 → 直接走下面的選擇器。
+    //    逾時／失敗／不在 client → 才退回下方的守衛／節流／導覽。最多試一次，不會無限重入。
+    //    必須排在守衛之前：已經在 LIFF 瀏覽器裡時就地 init 就會成功，根本不需要守衛或導覽。
+    if(inPlaceInit === 1){
+      if(tip) tip.textContent = '正在開啟分享…請稍等一下。';
+      return;
+    }
+    if(inPlaceInit === 0 && window.liff){
+      inPlaceInit = 1;
+      if(tip) tip.textContent = '正在開啟分享…請稍等一下。';
+      try{
+        if(!liffInitP) liffInitP = liff.init({ liffId: LIFF_ID });
+        await Promise.race([liffInitP,
+          new Promise((_, rej) => setTimeout(() => rej(new Error('in-place init timeout')), 4000))]);
+        if(liff.isInClient()){
+          liffReady = true;
+          inPlaceInit = 2;
+          diag('就地 liff.init OK｜inClient=true｜loggedIn=' + liff.isLoggedIn() + ' → 直接開選擇器');
+          return shareCard();
+        }
+        diag('就地 liff.init 完成但不在 LIFF client → 改用導覽', true);
+      }catch(e){
+        diag('就地 liff.init 失敗：' + (e && (e.message || e.code) || e) + ' → 改用導覽', true);
+      }
+      inPlaceInit = 2;
+    }
+    // 只有在「已經在分享流程裡」時才不重複導覽（避免 LIFF-to-LIFF 疊加）。
+    // 注意：名片頁按分享後，LINE 是另開一個 LIFF 視窗，原本這頁不會重新載入，
+    // 所以不能用「本次載入已導覽過」的布林旗標（會讓第二次之後永遠被擋住）。
+    if(inShareMode || nestedSeen){
+      diag('已在分享流程中 → 不重複導覽', true);
+      if(tip) tip.textContent = '分享功能正在開啟，請稍等一下。';
+      return;
+    }
+    if(Date.now() - navLastAt < 1500){
+      diag('剛剛才導覽過（節流 1.5 秒）→ 先等一下');
+      if(tip) tip.textContent = '正在開啟分享…請稍等一下。';
+      return;
+    }
+    // ── 導覽到分享專用網址 ──
+    //    選擇器只能在 LIFF 瀏覽器裡運作：在名片頁（一般內建瀏覽器、沒有 session）
+    //    就地呼叫會變成空白畫面（真機實測）。所以一律導覽過去，由那一頁負責呼叫。
+    navLastAt = Date.now();
+    // 除錯時把 debug=1 一起帶過去，那一頁的診斷面板才看得到
+    const _dbg = decodeURIComponent(location.search + (location.hash || '')).indexOf('debug=1') !== -1
+                 ? '&debug=1' : '';
+    diag('看名片模式 → 導覽到分享專用網址 ' + SHARE_URL + _dbg);
+    location.href = SHARE_URL + _dbg;
+    return;
+  }
+
+  // 不在 LINE 裡（Safari／Chrome 等外部瀏覽器）→ 選擇器不可能運作。
+  // 不要退回系統分享選單（那送出去是連結、不是原生卡片），
+  // 改顯示一顆真正的連結讓使用者自己點。
+  if(!liffReady && !inLineApp){ showOpenInLine(); return; }
+
+  // 1) 在 LINE 內 → 用 shareTargetPicker 送出原生 Flex 卡片
+  if(liffReady){
+    shareStarted = true;
+    if(!liff.isLoggedIn()){
+      diag('尚未登入 LIFF，導向登入…');
+      const _n = (function(){ try{ return parseInt(localStorage.getItem('shareTry')||'0',10)||0; }catch(e){ return 0; } })();
+      if(_n >= 2){
+        diag('已重試 ' + _n + ' 次仍無法登入 → 停止（避免無限迴圈）', true);
+        if(tip) tip.textContent = '分享功能沒能啟動（LIFF 未登入，已重試 ' + _n + ' 次）。請截圖這一頁給我。';
+        await shareLinkFallback('LIFF 未登入（重試 ' + _n + ' 次）');
+        return;
+      }
+      try{ localStorage.setItem('shareTry', String(_n + 1)); sessionStorage.setItem('pendingShare','1'); }catch(e){}
+      diag('尚未登入 LIFF → 導向登入（第 ' + (_n + 1) + ' 次，目前網址 ' + location.href.length + ' 字元）');
+      try{ liff.login({ redirectUri: SHARE_REDIRECT }); return; }catch(e){ diag('登入失敗：'+e, true); }
+    }
+    if(!flexPayload){
+      diag('flex-cards.json 沒載入 → 無法送原生卡片', true);
+      await shareLinkFallback('沒有卡片內容');
+      return;
+    }else if(!liff.isApiAvailable('shareTargetPicker')){
+      diag('shareTargetPicker 不可用 → Console 的 LIFF 分頁還沒按 Enable', true);
+      if(tip) tip.textContent = '分享功能還沒開通（LINE 後台的 LIFF 分頁要按 Enable），請聯絡我處理。';
+      await shareLinkFallback('shareTargetPicker 不可用');
+      return;
+    }else{
+      let msg, label;
+      msg = [payloadForSend()];
+      label = '完整 7 張 Flex 卡片';
+      diag('本次送出類型：' + label);
+      try{
+        const res = await liff.shareTargetPicker(msg, { isMultiple: true });
+        try{ localStorage.removeItem('shareTry'); }catch(e){}
+        if(res){
+          diag('shareTargetPicker 回傳成功，卡片已送出');
+          tip.textContent = '✅ 已送出，謝謝你幫忙分享！';
+          closeSoon(900);          // 讓使用者瞥一眼確認訊息，再關掉
+        }else{
+          diag('使用者取消（回傳 null），沒有送出');
+          closeSoon(600);          // 取消也關掉，不要讓分享者停在流程頁
+        }
+        return;
+      }catch(e){
+        diag('shareTargetPicker 失敗：' + (e && (e.message || e.code) || e), true);
+        diag('→ 常見原因：Flex 內容不符規格、或尚未 Enable', true);
+        if(tip) tip.textContent = '分享沒有成功，請關掉重開再試一次。（錯誤：' + (e && (e.code || e.message) || e) + '）';
+        await shareLinkFallback('picker 失敗');
+        return;
+      }
+    }
+  }else{
+    diag('LIFF 未就緒（liffReady=false）→ 這次只會用一般分享，對方收到的是「連結」不是卡片', true);
+  }
+
+  // 2) 一般瀏覽器 → 原生分享選單，或複製網址
+  const data = { title: SHARE_TITLE, text: SHARE_TEXT, url: location.href };
+  try{
+    if(navigator.share){ diag('改用系統分享選單（navigator.share）'); await navigator.share(data); return; }
+    await navigator.clipboard.writeText(location.href);
+    diag('已複製網址到剪貼簿');
+    alert('網址已複製，貼到 LINE 就能傳給朋友');
+  }catch(e){ diag('一般分享也失敗：' + e, true); }
+}
+
+/* 一頁式網頁上的按鈕也給同樣的按壓回饋
+   （LINE 內建瀏覽器的 :active 不可靠，所以用 pointer/touch 事件補 class） */
+(function(){
+  document.querySelectorAll('.btn, .topbar button, .share button').forEach(b => {
+    const down = () => b.classList.add('is-pressed');
+    const up   = () => b.classList.remove('is-pressed');
+    ['pointerdown','touchstart'].forEach(e => b.addEventListener(e, down, {passive:true}));
+    ['pointerup','pointercancel','touchend','touchcancel','pointerleave','blur']
+      .forEach(e => b.addEventListener(e, up, {passive:true}));
+  });
+  // 從外部連結返回時，把殘留的按下狀態清掉
+  window.addEventListener('pageshow', () =>
+    document.querySelectorAll('.is-pressed').forEach(e => e.classList.remove('is-pressed')));
+})();
+
+/* 滑動時更新「n / 7」指示（主卡算第 1 張）
+   包成函式：中繼頁載入客戶的名片頁內容後要重新綁定一次 */
+function bindRail(){
+  const rail = document.getElementById('rail'), countEl = document.getElementById('count');
+  if(!rail || !countEl) return;
+  const n = rail.children.length;          /* 用實際張數，不要寫死 */
+  /* 圓點：先在 fragment 建好再一次換掉文字，最後才加 .is-dots；
+     中途出錯就保留原本的靜態文字 */
+  let dots = [];
+  try{
+    const frag = document.createDocumentFragment();
+    for(let i = 0; i < n; i++){
+      const d = document.createElement('i');
+      d.setAttribute('role', 'button');
+      d.setAttribute('tabindex', '0');
+      d.setAttribute('aria-label', '第 ' + (i + 1) + ' 張，共 ' + n + ' 張');
+      frag.appendChild(d);
+      dots.push(d);
+    }
+    countEl.textContent = '';
+    countEl.appendChild(frag);
+    countEl.classList.add('is-dots');
+  }catch(e){ dots = []; }
+  const goTo = i => {
+    const c = rail.children[i];
+    if(!c) return;
+    /* 與 setCount 同一套座標：讓該張的中心對齊視窗中心 */
+    const left = c.offsetLeft - rail.offsetLeft + c.offsetWidth / 2 - rail.clientWidth / 2;
+    const calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    try{ rail.scrollTo({left: left, behavior: calm ? 'auto' : 'smooth'}); }
+    catch(e){ rail.scrollLeft = left; }
+  };
+  const dotAt = t => { const d = t.closest ? t.closest('i') : null; return d ? dots.indexOf(d) : -1; };
+  countEl.addEventListener('click', e => { const i = dotAt(e.target); if(i >= 0) goTo(i); });
+  countEl.addEventListener('keydown', e => {
+    if(e.key !== 'Enter' && e.key !== ' ') return;
+    const i = dotAt(e.target);
+    if(i >= 0){ e.preventDefault(); goTo(i); }
+  });
+  let shown = -1;
+  const setCount = () => {
+    /* 取「中心最接近滑動視窗中心」的那一張當目前頁碼。
+       原本的判斷是「中心在視窗左半邊就算過關」→ 最後一張永遠過不了中線，
+       所以舊版會停在 6/7 數不到最後一張。 */
+    const mid = rail.scrollLeft + rail.clientWidth / 2;
+    let best = 0, bestD = Infinity;
+    [...rail.children].forEach((c, i) => {
+      /* offsetLeft 是相對 offsetParent，要扣掉 rail 自己的位移才能跟 mid 比 */
+      const center = c.offsetLeft - rail.offsetLeft + c.offsetWidth / 2;
+      const d = Math.abs(center - mid);
+      if(d < bestD){ bestD = d; best = i; }
+    });
+    if(best === shown) return;
+    shown = best;
+    if(dots.length){
+      dots.forEach((d, i) => {
+        d.classList.toggle('on', i === best);
+        if(i === best) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+    }else{
+      countEl.innerHTML = '<b>' + (best + 1) + '</b> / ' + n + '　左右滑動看更多';
+    }
+    /* 最接近中央的卡片加深陰影（只動 box-shadow，不動 transform） */
+    [...rail.children].forEach((c, i) => c.classList.toggle('is-center', i === best));
+    updateArrows();
+  };
+  /* 左右箭頭：rail 本身會捲動，箭頭要放在外層 .rail-wrap 才不會跟著捲走。
+     重複呼叫時先清掉舊箭頭再建，不會重複 */
+  let arrowL = null, arrowR = null;
+  const updateArrows = () => {
+    if(!arrowL) return;
+    const can = rail.scrollWidth - rail.clientWidth > 4;     /* 不需要捲動就不顯示 */
+    arrowL.hidden = arrowR.hidden = !can;
+    arrowL.disabled = shown <= 0;
+    arrowR.disabled = shown >= n - 1;
+    /* 垂直對齊目前那張卡的中心（rail 非 positioned，卡片 offsetTop 即相對 .rail-wrap，已含 4px padding） */
+    const card = rail.children[Math.max(0, shown)];
+    if(card && can){
+      const top = Math.round(card.offsetTop + card.offsetHeight / 2 - (arrowL.offsetHeight || 40) / 2);
+      arrowL.style.top = arrowR.style.top = top + 'px';
+    }
+  };
+  try{
+    let wrap = rail.parentNode;
+    if(!wrap.classList.contains('rail-wrap')){
+      wrap = document.createElement('div');
+      wrap.className = 'rail-wrap';
+      rail.parentNode.insertBefore(wrap, rail);
+      wrap.appendChild(rail);
+    }
+    wrap.querySelectorAll('.rail-arrow').forEach(a => a.remove());
+    const mk = (dir, label, glyph) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'rail-arrow ' + dir;
+      b.setAttribute('role', 'button');
+      b.setAttribute('aria-label', label);
+      b.textContent = glyph;
+      wrap.appendChild(b);
+      return b;
+    };
+    arrowL = mk('prev', '上一張', '‹');
+    arrowR = mk('next', '下一張', '›');
+    /* 按鈕原生支援 Enter/Space 觸發 click */
+    arrowL.addEventListener('click', () => goTo(Math.max(0, shown - 1)));
+    arrowR.addEventListener('click', () => goTo(Math.min(n - 1, shown + 1)));
+    window.addEventListener('resize', updateArrows);
+  }catch(e){ arrowL = arrowR = null; }
+  /* scroll 事件節流：每個畫面最多算一次 */
+  let ticking = false;
+  rail.addEventListener('scroll', () => {
+    if(ticking) return;
+    ticking = true;
+    (window.requestAnimationFrame || setTimeout)(() => { ticking = false; setCount(); });
+  }, {passive:true});
+  setCount();
+}
+bindRail();
+</script>
+<script>
+/* 視覺增強（獨立 script：上面的主程式出錯也不會牽連圖片顯示）。
+   全部用 document 層級委派，中繼頁事後塞進來的內容也有效。 */
+
+/* 作品牆／施工項目圖：點圖放大，可左右切換（箭頭／鍵盤←→／手機左右滑）。
+   作品牆的所有圖算一組、施工項目圖算另一組，切換只在同一組內循環。
+   關閉：點背景、點 ✕、按 Esc。點圖片本身不關（避免誤觸）。 */
+(function(){
+  try{
+    const box = document.getElementById('lightbox'), big = document.getElementById('lightboxImg');
+    if(!box || !big) return;
+    const btnPrev = document.getElementById('lbPrev'), btnNext = document.getElementById('lbNext');
+    const countEl = document.getElementById('lbCount'), btnClose = document.getElementById('lbClose');
+    /* 相簿＝「最靠近的那個 [data-album] 容器裡的所有圖」。
+       現場紀錄每個案場一個 data-album，施工項目／施工案例也各一個 → 切換不會跨組。 */
+    const albumOf = el => {
+      const c = el.closest('[data-album]');
+      return c ? Array.prototype.slice.call(c.querySelectorAll('img')) : null;
+    };
+    let list = [], idx = 0, prevOverflow = null;
+
+    const show = i => {
+      if(!list.length) return;
+      idx = (i % list.length + list.length) % list.length;   /* 頭尾相接，一直按都有圖 */
+      const im = list[idx];
+      big.src = im.currentSrc || im.src;
+      big.alt = im.alt || '';
+      if(countEl){
+        countEl.textContent = (idx + 1) + ' / ' + list.length;
+        countEl.hidden = list.length < 2;
+      }
+    };
+    const step = d => show(idx + d);
+
+    const close = () => {
+      if(box.hidden) return;
+      box.hidden = true;
+      big.removeAttribute('src');
+      document.body.style.overflow = prevOverflow || '';
+      prevOverflow = null; list = [];
+    };
+
+    document.addEventListener('click', e => {
+      const t = e.target;
+      if(!t || !t.closest || !box.hidden) return;
+      const img = t.closest('.wall img, .craft img');   /* 已被換成 .ph 的就不會命中 */
+      if(!img || !(img.currentSrc || img.src)) return;
+      list = albumOf(img) || [];
+      if(!list.length) return;
+      if(btnPrev) btnPrev.hidden = btnNext.hidden = list.length < 2;
+      prevOverflow = document.body.style.overflow;
+      document.body.style.overflow = 'hidden';
+      box.hidden = false;
+      show(list.indexOf(img));
+    });
+
+    box.addEventListener('click', e => {
+      const t = e.target;
+      if(t === big) return;                             /* 點圖片本身不關 */
+      if(t.closest && t.closest('.lb-nav')) return;      /* 箭頭自己的 click 處理 */
+      if(t.closest && t.closest('.lb-close')) return;
+      close();                                          /* 點背景關閉 */
+    });
+    if(btnClose) btnClose.addEventListener('click', close);
+    if(btnPrev) btnPrev.addEventListener('click', () => step(-1));
+    if(btnNext) btnNext.addEventListener('click', () => step(1));
+    document.addEventListener('keydown', e => {
+      if(box.hidden) return;
+      if(e.key === 'Escape' || e.key === 'Esc') close();
+      else if(e.key === 'ArrowLeft') step(-1);
+      else if(e.key === 'ArrowRight') step(1);
+    });
+
+    /* 手機左右滑動切換 */
+    let tx = 0, ty = 0, swiping = false;
+    box.addEventListener('touchstart', e => {
+      if(e.touches.length !== 1) return;
+      tx = e.touches[0].clientX; ty = e.touches[0].clientY; swiping = true;
+    }, {passive:true});
+    box.addEventListener('touchend', e => {
+      if(!swiping) return;
+      swiping = false;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - tx, dy = t.clientY - ty;
+      if(Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    }, {passive:true});
+  }catch(e){}
+})();
+
+/* 作品牆縮圖按壓回饋（既有 .btn/.topbar/.share 的 is-pressed 邏輯不動；這裡用委派） */
+(function(){
+  try{
+    const clear = () => document.querySelectorAll('.wall figure.is-pressed')
+      .forEach(f => f.classList.remove('is-pressed'));
+    const down = e => {
+      const f = e.target && e.target.closest ? e.target.closest('.wall figure') : null;
+      if(f) f.classList.add('is-pressed');
+    };
+    ['pointerdown','touchstart'].forEach(ev => document.addEventListener(ev, down, {passive:true}));
+    ['pointerup','pointercancel','touchend','touchcancel','dragstart']
+      .forEach(ev => document.addEventListener(ev, clear, {passive:true}));
+    window.addEventListener('pageshow', clear);
+  }catch(e){}
+})();
+
+/* 圖片淡入：has-js 只在監聽器都掛好之後才加；已載入完成的圖當場補 .loaded */
+(function(){
+  const root = document.documentElement;
+  try{
+    const mark = e => { const t = e.target; if(t && t.tagName === 'IMG') t.classList.add('loaded'); };
+    document.addEventListener('load', mark, true);    /* load/error 不冒泡，用捕獲階段接 */
+    document.addEventListener('error', mark, true);   /* 載入失敗也要解除透明（沒被 onerror 換掉的情況） */
+    root.classList.add('has-js');
+    document.querySelectorAll('img').forEach(img => { if(img.complete) img.classList.add('loaded'); });
+  }catch(e){ root.classList.remove('has-js'); }
+})();
+
+/* ── 桌機滑鼠拖曳捲動：按住左鍵拖＝捲動頁面（手機觸控維持原生，不介入） ──
+   規則：
+     1. 只有「滑鼠」裝置（hover + 精準指標）才啟用，手機／平板完全不掛監聽。
+     2. 位移超過 6px 才算拖曳，之後那一下 click 會被吞掉 → 不會誤觸連結或按鈕。
+     3. 起點在橫向卡片列（.rail）上：左右拖＝捲那一列（拖曳期間暫時關閉 scroll-snap，
+        放手後恢復，會自動吸附到最近一張卡）；上下拖則照樣捲頁面。 */
+(function(){
+  try{
+    if(!window.PointerEvent) return;
+    if(!(window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches)) return;
+    const root = document.documentElement;
+    const THRESH = 6;
+    let pid = null, moved = false, sx = 0, sy = 0, sl = 0, st = 0, snapEl = null, hsl = 0;
+
+    /* 找最近的可水平捲動容器（作品卡橫向列）：在上面左右拖＝捲那一列 */
+    const hScrollable = el => {
+      for(; el && el !== document.body; el = el.parentElement){
+        const ox = getComputedStyle(el).overflowX;
+        if((ox === 'auto' || ox === 'scroll') && el.scrollWidth - el.clientWidth > 4) return el;
+      }
+      return null;
+    };
+
+    const stop = () => {
+      if(pid === null) return;
+      pid = null;
+      if(snapEl){ snapEl.style.scrollSnapType = ''; snapEl = null; }   /* 放手後恢復吸附 */
+      root.classList.remove('dragging');
+    };
+
+    document.addEventListener('pointerdown', e => {
+      if(e.pointerType !== 'mouse' || e.button !== 0) return;
+      const t = e.target;
+      if(t && t.closest && t.closest('#lightbox, input, textarea, select, [contenteditable]')) return;
+      pid = e.pointerId; moved = false;
+      sx = e.clientX; sy = e.clientY;
+      sl = window.scrollX; st = window.scrollY;
+      snapEl = hScrollable(t);
+      hsl = snapEl ? snapEl.scrollLeft : 0;
+      if(snapEl) snapEl.style.scrollSnapType = 'none';                  /* 拖曳期間不要被吸附拉扯 */
+    }, true);
+
+    document.addEventListener('pointermove', e => {
+      if(e.pointerId !== pid) return;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if(!moved){
+        if(Math.abs(dx) < THRESH && Math.abs(dy) < THRESH) return;     /* 還沒拖動＝當成點擊 */
+        moved = true;
+        root.classList.add('dragging');
+      }
+      if(snapEl && Math.abs(dx) > Math.abs(dy)){
+        snapEl.scrollLeft = hsl - dx;                                   /* 橫向列：左右拖 */
+      }else{
+        window.scrollTo(sl - dx, st - dy);                              /* 其他區域：拖頁面 */
+      }
+      e.preventDefault();                                               /* 不選取文字、不拖圖 */
+    }, {passive:false});
+
+    ['pointerup','pointercancel'].forEach(ev =>
+      document.addEventListener(ev, e => { if(e.pointerId === pid) stop(); }, true));
+    window.addEventListener('blur', stop);
+    window.addEventListener('pagehide', stop);
+
+    /* 拖曳結束的那一下 click 吞掉，避免誤觸底下的連結／按鈕 */
+    document.addEventListener('click', e => {
+      if(!moved) return;
+      moved = false;
+      e.preventDefault(); e.stopPropagation();
+    }, true);
+    document.addEventListener('dragstart', e => { if(pid !== null) e.preventDefault(); });
+
+    root.classList.add('drag-scroll');   /* 游標樣式（CSS）掛在最後，失敗就不會有怪游標 */
+  }catch(e){}
+})();
+
+/* ── 底部常駐列：靜止 1.5 秒後自動收起，一捲動（含滑鼠拖曳）就滑出來 ──
+   目的：不讓兩顆按鈕一直蓋住畫面下方的內容。
+   規則：
+     1. 收起狀態是 JS 自己加上 html.dock-idle 才會生效——JS 沒跑＝按鈕永遠顯示（保命線）。
+     2. 捲到頁尾（距底 60px 內）不收：那時列已在自然位置、不會蓋到東西。
+     3. 鍵盤 Tab 進到按鈕（focusin）也強制顯示。 */
+(function(){
+  try{
+    const root = document.documentElement;
+    const dock = document.querySelector('.dock');
+    if(!dock) return;
+    const IDLE_MS = 1500, BOTTOM_GAP = 60;
+    let t = null;
+    const nearBottom = () => (window.innerHeight + window.pageYOffset) >=
+                              (document.documentElement.scrollHeight - BOTTOM_GAP);
+    const hide = () => { if(!nearBottom()) root.classList.add('dock-idle'); };
+    const show = () => {
+      root.classList.remove('dock-idle');
+      if(t) clearTimeout(t);
+      t = setTimeout(hide, IDLE_MS);
+    };
+    ['scroll','wheel','touchmove'].forEach(ev => window.addEventListener(ev, show, {passive:true}));
+    window.addEventListener('resize', show, {passive:true});
+    window.addEventListener('pageshow', show);
+    dock.addEventListener('focusin', show);
+    show();          /* 載入時先顯示，靜止 1.5 秒後才收起 */
+  }catch(e){}
+})();
+</script>
+<!--VIEW_TRACK_BEGIN-->
+<script>
+/* 名片頁瀏覽數（由 rebuild_page.py 產生，勿手改）
+   筆數 ＝ view 事件（頁面被開啟一次）
+   人數 ＝ 不重複的來訪者（匿名裝置碼 ＋ LINE 身分，後端雜湊去重）
+   數字來源 ?pub=（後端未更新時退回 ?views=，此時只顯示筆數）
+   另送 ua（排除自動化流量用）與 ref（來源管道標記，連結自己帶 ?ref= 或 utm_source） */
+(function(){
+  try{
+    var API = "https://ecard-ops-api.pages.dev", SLUG = "roger";
+    if(!API || !SLUG) return;
+    /* 匿名裝置碼：只存在瀏覽器本機（localStorage），用來算「不重複人數」；不含任何個資 */
+    var DID = '';
+    try{
+      DID = localStorage.getItem('cardDid') || '';
+      if(!DID){
+        DID = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+        localStorage.setItem('cardDid', DID);
+      }
+    }catch(e){ DID = ''; }
+    /* 來源管道標記：連結自己帶的 ?ref=（找不到就退 utm_source），例如 ?ref=qr、?ref=ig-bio */
+    var REF = '';
+    try{
+      var mm = /[?&]ref=([^&#]*)/.exec(location.search || '') ||
+               /[?&]utm_source=([^&#]*)/.exec(location.search || '');
+      REF = mm ? decodeURIComponent(mm[1]).slice(0, 60) : '';
+    }catch(e){ REF = ''; }
+    /* 1) 記錄：無條件、立即送出（只靠 sessionStorage 去重），不等任何 GET */
+    var first = false;
+    try{ if(sessionStorage.getItem('viewLogged') !== '1'){ sessionStorage.setItem('viewLogged','1'); first = true; } }catch(e){ first = true; }
+    if(first){
+      var body = JSON.stringify({slug:SLUG, target:'view', uid:DID, ts:Date.now(),
+                                 ua:navigator.userAgent, ref:REF, err:'view', name:'', pic:''});
+      try{
+        if(!(navigator.sendBeacon &&
+             navigator.sendBeacon(API, new Blob([body], {type:'text/plain;charset=utf-8'})))){
+          fetch(API, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'},
+                      body:body, keepalive:true}).catch(function(){});
+        }
+      }catch(e){}
+    }
+    /* 2) 顯示：另外排程，延後 1.2 秒讓上面的記錄先落地；失敗一律靜默，不影響記錄。
+          先 ?pub=（筆數＋人數）；失敗／無效 → 退回 ?views=（只有筆數）；都失敗就維持隱藏 */
+    setTimeout(function(){
+      var el = document.getElementById('viewCount');
+      if(!el) return;
+      function get(q){ return fetch(API + q + encodeURIComponent(SLUG)).then(function(r){ return r.json(); }); }
+      function show(t){ el.textContent = t; el.style.display = ''; }
+      try{
+        get('?pub=').then(function(d){
+          if(d && d.ok && Number(d.views) > 0){
+            show('👀 已有 ' + d.views + ' 筆瀏覽' + (Number(d.visitors) > 0 ? '・' + d.visitors + ' 人看過' : ''));
+            return;
+          }
+          throw 0;
+        }).catch(function(){
+          return get('?views=').then(function(d){
+            if(d && d.ok && Number(d.views) > 0) show('👀 已有 ' + d.views + ' 筆瀏覽');
+          });
+        }).catch(function(){});
+      }catch(e){}
+    }, 1200);
+  }catch(e){}
+})();
+</script>
+<!--VIEW_TRACK_END-->
+<!--CLICK_TRACK_BEGIN-->
+<script>
+/* 按鈕點擊追蹤（頁內加法：不改按鈕、不改流程；只在點擊時背景送一筆事件）
+   由 rebuild_page.py 產生，勿手改 */
+(function(){
+  try{
+    var API = "https://ecard-ops-api.pages.dev", SLUG = "roger";
+    if(!API || !SLUG) return;
+    /* 匿名裝置碼：與瀏覽數追蹤共用同一個 cardDid（沒有就建立），
+       這樣同一台裝置不會被算成兩個人 */
+    var DID = '';
+    try{
+      DID = localStorage.getItem('cardDid') || '';
+      if(!DID){
+        DID = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+        localStorage.setItem('cardDid', DID);
+      }
+    }catch(e){ DID = ''; }
+    function labelOf(el){
+      var a = el && el.closest ? el.closest('a,button') : null;
+      if(!a) return '';
+      var v = a.getAttribute('data-link'); if(v) return v;
+      v = a.getAttribute('data-svc');      if(v) return v;
+      var cls = a.className || '', href = a.getAttribute('href') || '';
+      if(/(^|\s)tel(\s|$)/.test(cls) || /^tel:/i.test(href)) return 'tel';
+      if(/(^|\s)line(\s|$)/.test(cls) || /line\.me/i.test(href)) return 'line';
+      if(/(^|\s)ss-openline(\s|$)/.test(cls)) return 'share';
+      if(/^mailto:/i.test(href)) return 'web';
+      if(/google\.[a-z.]+\/maps|maps\.google/i.test(href)) return 'map';
+      if(/repair-intake|taskgo/i.test(href)) return 'svc_engineer';
+      if(/^https?:/i.test(href)) return 'web';
+      if(/^#/.test(href)) return 'page';
+      return '';
+    }
+    document.addEventListener('click', function(e){
+      try{
+        var t = labelOf(e.target); if(!t) return;
+        var body = JSON.stringify({slug:SLUG, target:t, uid:DID, ts:Date.now(),
+                                   ua:navigator.userAgent, ref:'', err:'', name:'', pic:''});
+        if(navigator.sendBeacon && navigator.sendBeacon(API, new Blob([body], {type:'text/plain;charset=utf-8'}))) return;
+        fetch(API, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:body, keepalive:true}).catch(function(){});
+      }catch(err){}
+    }, true);
+  }catch(e){}
+})();
+</script>
+<!--CLICK_TRACK_END-->
+</body>
+</html>
